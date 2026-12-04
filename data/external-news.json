@@ -1,14 +1,214 @@
 {
-  "updatedAt": "2026-12-03T07:14:54.834940+00:00",
+  "updatedAt": "2026-12-04T07:54:43.608946+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
     {
-      "title": "92세 무릎수술 환자도 24시간 감시…AI 모니터링 도입",
-      "source": "식약일보",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5Y1Fzd0ZfX1BIUHV1NzFUSmQ0QXB6VHM1WG1BdHFqdm96TUg0djczWjZGM3lvSXN6WW40?oc=5",
-      "publishedAt": "2026-12-03T07:00:00+00:00",
-      "category": "환자안전",
+      "title": "보훈공단, 지역사회공헌 2년 연속 S등급…‘언어폭력 없는 기업’ 인증도",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DeGRjdDFTZV90MzY3VVFLdUcyQWF6dFlQbWdnVzJpX3lYODAxSlJhc2pYYW16V3V4enhqLWFwZmxBVVhYN2otUWhqeW5TREE1Qks5Y3NpNHJYQnFnMkVOSXpMOTQ?oc=5",
+      "publishedAt": "2026-12-04T07:30:17+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "75번째 독립운동 간호사…김안나 선생, 대통령표창",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94NFRpY0lZaE82U2ViMkI0dFRtTjllR3B2a2JHSkE1Z250M1V3eTZpOGJESTdmQ25scW1qVDZHZGFZeloxUTF1ZXBkTUh2UGM0WC12NDIyZ2RkLURQZVBMWtIBeEFVX3lxTE9MZVd1bDI4THVaZEZVNGlIckhUb1FTM192cE8yZFpJVmFXd2xYdlJWQTdjSWRRZFYzQ1Zpek9NcnF2dTJPS3NhcE5RMWVvTXUtclNobmlOV1czREFCTUxoalZLUmtXdGZVaEdaa1NfT2VrbDJLU2Fueg?oc=5",
+      "publishedAt": "2026-12-04T07:11:58+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "“AI 시대 간호 변화·환자 안전 모색”…충북간호사회",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VdUFWS0NYSk5hYkctcnZpa2psQUpOYnR3MTNFWGNIVXA4Q09lRVZqYlAyNFNrZVZVN2RmeWdyTHFIOVFvczMyMWZVTXBscThMVU9XV3VPQTR2enhRdmV0ZU16R1lrU0NkME5qRW53?oc=5",
+      "publishedAt": "2026-12-04T06:58:10+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "​독립운동가 간호사 75번째 발굴… 김안나 선생 표창 추서",
+      "source": "시사타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRVZ5cXBlbXpVWk5zTzFLM2Y3WnFpSTlBWHhRNnZaLUNxNkp4cTl2RGFkYW5ORUVkSENIdXRYRXc0VXRrTndrb1NZSzdncUEzb3FUTG5RV1FpLWh6RVlnQWdZenY0d3ROV1FlZXJ6amhXRGJwcFpPd0FkcWZHS0pEZFZ3?oc=5",
+      "publishedAt": "2026-12-04T06:49:23+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "보훈공단, 지역사회공헌 인정제 2년 연속 최고등급",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xamhLWWJnM3Nqc2ZyVkxRQVNhdEtUMXdTT1pEQUVKSm5HOGV4Nk4xVlVfNXppSlBmZ0EwNHFtRjdSNDdLbGtFa0NxVW8wYjItMWtUZF9rWllPNjQxY1g0dWhtVEM?oc=5",
+      "publishedAt": "2026-12-04T06:45:39+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "공보의 제도 한계 되풀이 우려…지역의사제·국립의전원, 제도 설계 보완 과제 제시",
+      "source": "경기메디뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xcGF3NzM2ZVpDRE5xODVzeEFHb0Nmc081eXh6YWxEZHVOdUpaV3QxZElxcWxiMWpPbG5wRUZuZ2NrTk1zbGlPRHgzMndpVlIxa1dIMUE2aHFuTlhfaFE2cWd2Ri1HTGY3bkE?oc=5",
+      "publishedAt": "2026-12-04T06:32:03+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "경상남도의회 표병호·김진기 도의원, 양산부산대병원 찾아 감염병 대응·장애인 건강·재활의료 현안 논의",
+      "source": "경남도민뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZQXJoVTlXRVB6N0VnWXVweUlBejRrQjZjTHBBdm9TUklYdGdvTS1TTVZZWlhXRUVVaFlIM3FTenJKb2E2Z0h0VEdYRVFtczVjdmQ4R3Bxbkc1UEhSQ3U3Q0hPdw?oc=5",
+      "publishedAt": "2026-12-04T06:30:17+00:00",
+      "category": "부산·지역보건",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "이민 가정의 양육을 간호학으로…故 김은정 교수, 美 간호계 사후 펠로 선정",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYWnhXSlp6SVpKWWktMEpCRndRclNJak5waGk4Znh3ZjBLZmVPQU1QMjM3WVV6WTVOY1p1ZlZUa3hnR251VzlmUUpITDlLZnlJa3Q4dXhyY2tlOWlFRGRBdDI3bzFuYXR4ZlE3WHN3?oc=5",
+      "publishedAt": "2026-12-04T06:10:49+00:00",
+      "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "내년 상반기 간호교육인증평가, 이달 신청 접수…6월 결과 통보",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hNHIwSWl5czNVYVY0VnZFZTFhbGhWQ0xic1J3cHBlbDQxSnJmNDVPMzV4RGxYTXNFMDgwcXBCdUVtWVNxdFA5NEtveFdVVzJkZTNZbk52eTZtY1pueDVPakNObXd4RXlXTzVRT0J3?oc=5",
+      "publishedAt": "2026-12-04T04:42:23+00:00",
+      "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[2027 정시/건양대학교] “모든 전공에 AI를 더한다”… AI중심대학 선정으로 교육 대전환",
+      "source": "한국대학신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wN2RoZ2gzY3FPcmc1Sk5LRG52bzhTTFBrX29MWnh5UXgtSjM3NHdfdW1jTHFtSzRtMUVUOGh3bVlzSGszU0F1U2lSeVdTQnBEc1lLVU1KSXVCNGhHVnhvelRET09UZw?oc=5",
+      "publishedAt": "2026-12-04T04:17:00+00:00",
+      "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "일본, 온라인 진료 돕는 방문간호 수가 인상 검토",
+      "source": "캐어유 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NakpxdDVQQ2VuQ05MelRpMU5jVEJvMWU0czZEb2hzMFM5aGJSWXRjN1RpR1M2c0VMRldhTFFvdFFTTUxhTkM1empvSG5oZ0oyd19DSUk4Y0EwUUluTFllUDY5WDFTajhNVlJyZjBn?oc=5",
+      "publishedAt": "2026-12-04T03:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "韓·中·日 보건당국 국장급 회의…치매 돌봄·의료 AI 의제로",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MVjlUYTRUeXBfV3FlX1JYektDUC13NUNnZFlGTVk1NnYtc0lsS1lBaHlEWGdxbXFFMkFTdEJ6VUF5cmc3UkJIN1hQQTVJLUUzeEVhYUI0bVFHWkhvSW9GRXd1ZzhHd2JpcF9JdVV3?oc=5",
+      "publishedAt": "2026-12-04T02:04:47+00:00",
+      "category": "질병관리청",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "김덕기 박사의 시사마당 4 건강보험 진료비 124조 원 시대, 대한민국 사회보험의 지속가능성을 다시 묻다",
+      "source": "고령자주택신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04UER5SUpRbm9VTkFSQWhNaTB2b0JvQ25vclNMdFBvdldYUkEtSkJNeldQZ0o2eDdyR2lXMy1Nb2NBQ3cya3hPQl9OMUU0akhmRnFacTExWXQtWGMwMl96cXdZbUxQME5KN2lQQkJVTUhSdw?oc=5",
+      "publishedAt": "2026-12-04T00:32:45+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "일차의료의 현장, 모세혈관 역할에 주목할 때",
+      "source": "의사신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GR21HalNETm9Gazd5bWFvQjlmZkRBb053UjNMY1JHS0NXR2s1X3VPcFcySUYtN1hPRVhBeThXLUZIYy1ZckpLTUpUM09GbUZPLVV3UkxicDBUZktxai1QYl9YbzZtTzNjbkJXUThYVQ?oc=5",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "병의원 개원 러시…부동산·회계 ‘원스톱 자문’ 뜬다",
+      "source": "뉴스톱",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWWh1MnRVV25rS1dVYklkREsxZVFnRjhzTXV2ajc4dkRvazBWRjlCMjNHQ1U2Wk5vVDNlMzhnXzJyYmR6U2swWG9KdDVVMXhYX3J4UVh3eURJUDVON1E?oc=5",
+      "publishedAt": "2026-12-03T23:21:25+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "전담간호사 국가자격 신설 논란…“일반간호와 진료지원업무 구분부터”",
+      "source": "현대건강신문",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13RXNOSGxHdGdhOXRKV3JFR254bU1KNXFtZVdCVVZHaGltMVNPVjRrTW1KcUtNOUo0akNsSzNFOFlNNUNwX3JnV2V3a0FneWVyU1VnaEZB?oc=5",
+      "publishedAt": "2026-12-03T23:19:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "전담간호사 제도 안착, '전문성 조화'에 달렸다",
+      "source": "후생신보",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85QTN6eFRrWG9HdG1zUHdxSmpLeVBrVHlXY0xDZUdwMXJ2V1Vwb1FDYXpyYnF0eFVSU3VMTGZsbDRmT1BU?oc=5",
+      "publishedAt": "2026-12-03T22:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[칼럼] 의료행위의 '제값' 논쟁, 이제는 분류와 근거에서 출발해야",
+      "source": "청년의사",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01cFNaZ1M1Ukg0WWlkdEF0WGtIZVJ2T2dPOUJ1TU1weVNaLTBOQ3NJcEoxSi1keEpSdDJodHR4N3oydlkzaldBNjFHUk1KbDUtRXlEWHJjanhpMWU1c1Mxcllnb3Y5R21kNHQxT1dxSGplYzg30gF0QVVfeXFMTTVwU1pnUzVSSDRZaWR0QXRYa0hlUnZPZ085QnVNTXB5U1otME5Dc0lwSjFKLWR4SlJ0Mmh0dHg3ejJ2WTNqV0E2MUdSTUpsNS1FeURYcmNqeGkxZTVzUzFyWWdvdjlHbWQ0dDFPV3FIamVjODc?oc=5",
+      "publishedAt": "2026-12-03T21:30:19+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "임신 아니면 참가?…간호정책선포식 ‘억지 동원’ 논란",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DU29VMTJkSzZfUXk0SlhvVURqd2VRQWdZYUE2eHBGM054eGgxNHlnVTBRNnN5Y3VFTkowcjBiQVRUcUlVUTBXQjZrVVlka2xNYUJFTA?oc=5",
+      "publishedAt": "2026-12-03T09:04:17+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "간협 “간호·간병 ‘지역 우대 수가’ 신설 시급” 지적",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pb0p4V1NHbEUzbmtXR1h5OVZsLXRxVktpdU5MYVQ5aXFkY2pnMEtpMWxsUjM5SEwxTVFHcDltX1g3NHhLRWlRMTZzVnhabGxDMzdLc2hHYlIzb2M2amxvV1ZCelRJSWhlSlN3bW93?oc=5",
+      "publishedAt": "2026-12-03T08:26:48+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "대구가톨릭대의료원분회가 총파업에 돌입한 이유",
+      "source": "OhmyNews",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3S0Q2N0toNjhDTS1ZRHZNSTNiY0VGQTdlMkc0aUt5dVFWV20tYzFnckdhWS1vZUFaMndGd0dIS1ZaSktfX3B5UW5SVDU4VG5KUnFqanZXZC1RazlHNDZBeFFXLUd6aEthenNaeVM2SE00bzhl0gF0QVVfeXFMUHdLRDY3S2g2OENNLVlEdk1JM2JjRUZBN2UyRzRpS3l1UVZXbS1jMWdyR2FZLW9lQVoyd0Z3R0hLVlpKS19fcHlRblJUNThUbkpScWpqdldkLVFrOUc0NkF4UVctR3poS2F6c1p5UzZITTRvOGU?oc=5",
+      "publishedAt": "2026-12-03T07:46:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[기고] 전담간호사를 더 이상 제도의 사각지대에 방치해서는 안 된다",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdUVrTlQ2RmRYVjlvRmNaQ0F6cGwzZGVnVUxPZGZlNDJzc2poM3o2eGZVVHlmbllXMVg0ZW5pdVZ6YWdKXzJraFptUEVuRldBZWt4YTVRbnlEeGdGLWkyMERYa1YxTlZFSTZTZmZn?oc=5",
+      "publishedAt": "2026-12-03T07:22:20+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "과잉진료 줄이고 필수의료 보장 강화…금감원, 실손보험 개혁 기조 유지",
+      "source": "파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03R25GLU53aHZxNkZjMk0wOWJlTVF5ajdkcFdmQUxLdXFhemxKYk16VGpTLU9KODBoRkE2aE1MRkEyMEZITk1ELWlKWUVkVWtWekxkR0hHZmxwZUtMUzRwVklPSGxJZEFQUUtRUDYzYmVPby1i?oc=5",
+      "publishedAt": "2026-12-03T07:19:55+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "“20년 일해도 월급 제자리”…강원 간호조무사 열악한 처우",
+      "source": "강원도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WVEJYRXVhS1NYZ3BWU1J6dUhZMHdFTGZsLUpaWW9TYWNSMHdTbWtHMVNtVWRXenJRMUJScFBmQWlhTWxleTV1WHYyaHpGMmpwTk5GLV9oeHZUNmxQR245RVJ3VDZMb2pO?oc=5",
+      "publishedAt": "2026-12-03T07:06:28+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "간협, 서울역 전광판 통해 간호인력지원센터 대국민 홍보",
+      "source": "헬스포커스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84ajhFRGRfV3VCUmF0cXhaeUw3dEFLbW5sQURkM3BrSFhyZ2NmVzFvcDlzZ21kYlBQeW1aeDh0Z0hkYm5nUWVDRjRWdVc3a2pVSWNudklMRk91OGtYaXk1LThJUzNEUURpaUZCeDZTMFExZw?oc=5",
+      "publishedAt": "2026-12-03T06:58:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "경기도 예방가능외상사망률 6.6%로 급감…6년 만의 71% 개선 성과 : 정책",
+      "source": "의약일보",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVE5MTXhsZ3Q0Z18wM0xCY3hFS3kwNDJYa2Q3LTBxRm4xVjI0UnhfZXFzTGVoM3ZGYWJ0T29mN1lRQ2xmbVVyT3lwU2RQdGZkQUV2OQ?oc=5",
+      "publishedAt": "2026-12-03T06:06:24+00:00",
+      "category": "보건의료정책",
       "contentType": "언론기사"
     },
     {
@@ -36,44 +236,12 @@
       "contentType": "언론기사"
     },
     {
-      "title": "한림대강남성심병원, 제24회 의료 질 향상 경진대회 개최",
-      "source": "메디포뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpVE1aRGo0dC1OMDg4T0dBcnZScXNwaFdldW9LQTYyeFBibWdocDhlUUpZQzJmbkRjWFc1SHY5ZlBPa0t3NzFuVW01b2xCdzBMX0pZYmFlRDZUbFVaeFVsamRGLWs?oc=5",
-      "publishedAt": "2026-12-03T04:46:09+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "[2027 정시/대구가톨릭대학교] 의·약·보건 특성화 넘어 AI·로봇 등 첨단산업 인재양성 선도",
-      "source": "한국대학신문",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scUhoWm8xekNVLUstVlJuRkd0NU9OMXJOUEJUSUM4RmFmU2RwV0NnSTZXNTktejFRdEIwYk9lTDRvN3lwN0lxU00tcWFhQXRCb0V0d3p4ekdoU2xJTkJzSkw4UkNuZw?oc=5",
-      "publishedAt": "2026-12-03T04:44:37+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "[스코어보드 대상]이수진 \"돌봄정치로 국민 건강·생명 지킬 것\"",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pdk1FWkhlY1BLRzNmSTYyLVJNMk1kTmttZ3ZVeC1SM29zSy1TUTJzWnRZQkphbnZzMUljSEdpbFNfWUh6cmJlWDhlZWliYmh4S1dVSE9UczVxOWVSWXpCYUprUDY0VGJWLU43WE9ZZlR1d9IBckFVX3lxTE5pdk1FWkhlY1BLRzNmSTYyLVJNMk1kTmttZ3ZVeC1SM29zSy1TUTJzWnRZQkphbnZzMUljSEdpbFNfWUh6cmJlWDhlZWliYmh4S1dVSE9UczVxOWVSWXpCYUprUDY0VGJWLU43WE9ZZlR1dw?oc=5",
-      "publishedAt": "2026-12-03T04:29:07+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
       "title": "간호협회는 간호계 한목소리라는데, 회원은 결정 과정 공개 요구하고 학계는 반대",
       "source": "https://www.seoulilbo.co.kr/",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kSkJwQ0xUSnZYSXJicVlkZnZjUDUxSnIydDY2Nk1GdW5QTVNnNG5Lc2g5YlpPUDJIZ1I4NWNnX3k0VmZBRkE5RmQwOTRqM1lIRmJvYy0xZEEyVk1SQVhpNGdKZ0tmSDhjeFJUZ0xB?oc=5",
       "publishedAt": "2026-12-03T04:25:22+00:00",
       "category": "간호정책",
       "contentType": "언론기사"
-    },
-    {
-      "title": "결혼시장부터 돌봄 현장까지…한·중·일, 이틀간 서울서 인구정책포럼",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zR3FDZ1dYSERsOEhVS3Q3SFBhVWtrT21Udy1ha2RzTklUQnhrWHlsZVpwejdVQUVpYTNJazk5dlhUT2FDTHJsVFRlRUtVNE4xeWpWelROVTEtbUJCTmNnQTJoNk4wYmplamlNM2pB?oc=5",
-      "publishedAt": "2026-12-03T03:22:31+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
     },
     {
       "title": "\"전담간호사 역량, 국가가 검증해야\"…4개국 비교 연구서 제안",
@@ -116,14 +284,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "안성시 ‘의료·통합돌봄’ 정책, 지방자치콘텐츠대상 국회 행안위원장상 수상",
-      "source": "안성뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vS2s0VU40U0lTU2xLallUeFFDOHVfVFBtcko4YU9mTHkwZEFkRzhpcVowY0t1Z0d5b1l1SFlRdHo5QVFCV2h2WGFYbU52S0Vrd1NJaDgwWXFNNGVqU2lZcFJmRGNuUQ?oc=5",
-      "publishedAt": "2026-12-02T22:28:00+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "대한간호협회, 제41대 임원선거 내년 2월 23일 실시",
       "source": "후생신보",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95aWNvNFhzYm1lTy1qakN6c21rRVp4bnVaNnF0bWNfOXRBWjVZS1ZicFMyNlQxOXQ5WldxZjBKS1BtSzZp?oc=5",
@@ -132,12 +292,12 @@
       "contentType": "언론기사"
     },
     {
-      "title": "임강섭 복지부 초대 제약바이오산업과장, 김앤장으로",
-      "source": "약사공론",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43UFlRRmJXNGJVeVRZbjQ3anExUXlnT1BTYXJXZnU2MnBzc2RQNmI0RFVqNmtqR2FZaW9TVlZCc2tKYXVLblY4dElCSFBmWWJTWWtDb3haeHdKQ2o5aERKYWpLdHVPLWZvS0lCcA?oc=5",
-      "publishedAt": "2026-12-02T14:59:10+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
+      "title": "[분석] 퇴원 뒤 방문간호, 기관 수만으론 첫 방문을 알 수 없다",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oa1hWWFdSTGpJU1g1alhBYmVib0VGSTM3Ym1DZGVvQmhxQUptZHhxaHVpallYekU3NDZNLW9zUXUyZlVPYTk2UklpU0FZdnJoMEFWWWxIeUoxRXdkbWRLMjBmWnM?oc=5",
+      "publishedAt": "2026-12-02T21:09:14+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
     },
     {
       "title": "UGA 간호대학 신설…내년 첫 신입생 모집",
@@ -168,8 +328,8 @@
       "source": "의약뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OYzFwUUpzZ2FFQkxEbEMwT01mNzRMV1FGbVFwUWx2SGhhVUlZSVk4bzgwRkNkeUlwVHJCQzBkc1V5b3lkSXFzaGlqNkNRZ01CVEFwZXJkMmgwUHI0M0pnUUdJVzNWends?oc=5",
       "publishedAt": "2026-12-02T10:56:22+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
+      "category": "간호인력",
+      "contentType": "언론기사"
     },
     {
       "title": "고대 구로병원, 2026 R&D FAIR 개최 外",
@@ -177,14 +337,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rSGZGQlBRY0JpdHlCR1k0R2k0Z05mMUZUVnJyWlQ2ZFdkSTFKN3lKdTRjVFVmYXRlbF9ITGhDWi1jVVAzak5yOTJBbHR2TFRTR1pnT3RHQlYzTjJ4dlpUbmQ5RWc1aENy?oc=5",
       "publishedAt": "2026-12-02T10:40:01+00:00",
       "category": "부산·지역보건",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "제296 간호재활센터: 질적 향상, 브랜드 이미지 제고, 그리고 간호 및 재활 환자들에게 세심한 서비스 제공에 중점을 두고 있습니다.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc25kMGt4bEVjZ1ZTTlpFanFtZXdROG51dWt5aFRkMk9vR2tFSzZtTjkzT25PdnFrTFNWZ0tCVGZtRmkzZjlXNDRVSFZWYVNtT243NGRpYWhyTTBQSlk5clpkRHpFNjFHZ003WWtkMlZ0V29XUTNRT1dpQmljdTlsa1daN180OWprY3VaQkxkNkVxWWExMFl0Z25Sd0hycWZ3ajAwYkdIRU5OczNjM1VGUjI5ZUVYdmR1Y3hZM055Yjl1VmJ0dWtxdklQOGNNdw?oc=5",
-      "publishedAt": "2026-12-02T10:00:28+00:00",
-      "category": "환자안전",
       "contentType": "언론기사"
     },
     {
@@ -216,22 +368,6 @@
       "source": "보건신문",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hSGJfSGlKaFlnUVFoRW5VbzVUd1hTd0dLYXJ4S3l2N2NidWJqdV9IaDlFRmxhS21YTDJaT2tSdVppQ0swaE52QUc2a3Q3YWtfWlV5OTkxMHkxMGVPb0pkX0F0NA?oc=5",
       "publishedAt": "2026-12-02T07:13:04+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "대한간호협회, 7~8일 '통합재택간호' 국제심포지엄·세미나 개최",
-      "source": "https://www.2news.co.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrSWNMaGQ3STVSakEycEs2RGIzOVlQeW9pZDd2ckN0SkZlckl3ZDhZaG1MQ3NkNmpMQzN2Z3EwMzI1amxncVRKV0FwdnBvcGdjelFyenJ4U0ZIMjlWM2kxTXBhTFVCeWtr?oc=5",
-      "publishedAt": "2026-12-02T07:11:00+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "\"살던 집에서 건강한 노후\"…일본·네덜란드 재택간호 배운다",
-      "source": "뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pV0RjT1RWVXdCZ0dtU3dUN29OV3hPRjlVWEVzS3RCNHJoZzNFVnNmMTNTLWM3bTBvMHBVRDBudG5RdWJRdzhTcDJNR0hFRVBWRFN1QjhkbHVNSVB2?oc=5",
-      "publishedAt": "2026-12-02T07:07:47+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
     },
@@ -268,6 +404,30 @@
       "contentType": "언론기사"
     },
     {
+      "title": "서울 어린이집 2925곳 찾은 간호사들…영유아 7만 6401명 건강 살폈다",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QRzdtb0FTN0tOX2dKNnFKMnpaWkI5VGJ2b3Q1a0xJZ0kzNmxXTER0M3JsdnFobnUtUmdFeFh4emNqb0lCeUxLNFhDdDI4aHdJTHpsMGtzd0NiMUZtNnM5Ym8wUXJIbC1HdDdGSmln?oc=5",
+      "publishedAt": "2026-12-02T05:37:15+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "ICN “병원 치료서 ‘지역사회 돌봄’으로 전환해야”",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42dDhPSENBT1RSN1JpdVlXV2FSSTBmb3FBTzBHMWZVVFl3VVUtNndSZ0ZIN3hzQlBoNmM2eFpQTUF6LWNpUWdHNjc2aTJKZWtwa0J4M1o1ZFVONUpYbW9Gb1RheUVRMnRfa05tQW5B?oc=5",
+      "publishedAt": "2026-12-02T05:34:52+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[경복대학교 소식] 경복대학교 간호대학, '2026년 우수기관 초청 간담회' 개최…“AI·디지털 미래 간호교육 청사진 그리다”",
+      "source": "일요서울i",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KTlRTMjQxRDBUVFhvSWEza1BFQkFPemRLU01GT2VqREhtVW9LQi1ITVgwWi1reDFjVTBlcDJPYmE4VlJpcGxJUEdGbXN2NTE0Z05ILWgxWmFFalJiR2JocllSVFNFendDdm5iNlBtZw?oc=5",
+      "publishedAt": "2026-12-02T05:04:20+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
       "title": "\"살던 곳에서 건강한 노후\"... 통합재택간호 국제심포지엄",
       "source": "헬스이슈앤뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RU0RJZ0UxS0p4Q0FoVjNDRXhwYU5ncm56NnpxSGN4dkxuSEtkd3E2Q0R1enZqbXRsc1JxSEZjenhLRXZKRDBSUTl4RXRNM0FKYjJDcGlnSmM0MGxqTWpzTFA0Um5Xckxo?oc=5",
@@ -292,14 +452,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "장애인 통합돌봄 지역 정착 돕는다…복지부, 우수사례집 발간 추진",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LejZTRjR3aHdDRFBTVGM4QWQ4allDbmt6RmU0VnJ3Y01sUmxuTkR4RnRiTnJIemRGNU1hYlNuYzg1NzBCV2N3S0xBQ21uWWNXRDZFZDRpd1F3d3BrTXZ4ZE1OcHZNcTVzYzRsZS1B?oc=5",
-      "publishedAt": "2026-12-02T03:02:47+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "간협, ‘통합재택간호 미래’ 국제 심포지엄… 일·네덜란드 전문가 참여",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2UTRUZG5zbEtVbkdDMXlZeFlBdVNzcUhENzBqR25UNXZNZGdNUWpkOFlXeks3R1BrU1pIbm5uZjNlQzI5LV9Kci1fbVlFSXVmVDJLay1TSTlFQlFkNV9vd3NRNW8zeEdZNHE3YXVn?oc=5",
@@ -312,22 +464,6 @@
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tVzE0eUlFVTFTODN2R2JWYVBoS1BFSjNpd3BwNFFkd2FFZmJFUTBxWkdoMEtzcVZTdFFaSzRWOTd1UDBDU0p3S05RbEo5Sk1PQU9uWG5jaFNXTTJQVUJCXzBhS2V1RDcwd2N6eE9n?oc=5",
       "publishedAt": "2026-12-02T02:41:35+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "한림대강남성심병원, 제24회 의료서비스 QI 경진대회 개최",
-      "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hN2NQMGhwcHFpZXl1YXV3M21kcmhvZjZuZTl5ZGRyR1haQUZaRDRlLS15bFdTOEhMOVlGc291ZzNSMUQ3TGswRTRKelpkSGlEQXFYQUpsNGZTai1tMGFxS3BsanMxd3NvQUE?oc=5",
-      "publishedAt": "2026-12-02T02:11:06+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "한림대강남성심병원, ‘의료 질 향상(QI) 경진대회’ 개최",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GR1ltM25zcXBiY2xvT0NVN0NtY21fUkpVcWlSeFVmX3pwVkluRTVnbW9NdkVlSU1yUWVBRTZwTGJ6Y1pDT0RldWZ6U1FVME1IelY0dTU1dnA3bVAxLVoxOV9FR3BsbF9ROS1ld19n?oc=5",
-      "publishedAt": "2026-12-02T01:24:17+00:00",
       "category": "환자안전",
       "contentType": "언론기사"
     },
@@ -344,144 +480,8 @@
       "source": "메디컬투데이",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55QVFRVUpmV2tmVEIwLU9ya0J4MVJfa2daRUxGTExNTkUwNmRSSVFSTV91YWxkTXFqVXdhRkZhTUEzV3JPSUQ3TC1rR0NDNmpCSXlia1RpZk1SYzRoUG1na3VmLWk0YnVEQjhvNA?oc=5",
       "publishedAt": "2026-12-02T00:04:00+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "응급구조학과 교수협, 간호사 구급대원 SGA 삽입 확대 ‘보류’ 요구",
-      "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ055SUNoQjZwSHhlU3dLOUgtbmpLcUp3YVh5MUNEWTZCOGh3OGJqOHBDOE1yWnJja0pVbHpVejVFRjdVdUozd2gxdlJtR3N0eVNsaGUtem51RjF3dFFPOWRndjlNYVpiUmc?oc=5",
-      "publishedAt": "2026-12-01T23:58:07+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "간호계 “전담간호사 자격 법제화 조속 추진”",
-      "source": "데일리메디",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2aWdfUUhncTZwSnU0NGFSVjNlbzJCa184RDBlVjNpdE16dE1vckhsaTJURXRCbV93aENIb213aHBwVUdqTEZCZWFESjhGVlNLc1JWMnBaV3hxVmFIOV9acnBaRQ?oc=5",
-      "publishedAt": "2026-12-01T23:24:00+00:00",
-      "category": "정부·국회",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "“전담간호사 범위 지나치게 넓다…일반간호사 전문성까지 흔들”",
-      "source": "후생신보",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9reHRSNEFGTzEwUkd4U21DYVRQZ3JJMGNwakl2NTJkQnVXVUdQS1ZNZ0lKaDBlQXRGYVVKbEdDVHRiLURF?oc=5",
-      "publishedAt": "2026-12-01T22:33:00+00:00",
       "category": "간호인력",
       "contentType": "언론기사"
-    },
-    {
-      "title": "보건복지부-대한의사협회 의료현안협의체 제1차 회의 개최",
-      "source": "서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTZIN1pZRWwyUTBQUjRsMEJKVUI0R1dUSjZaMGtsSnZHMHNXckpiZkV5VHJteDVZVXdKZE02aEJCeVUwN1lsSXpreEZMNThBN0ZtZjNCa204QlhTX0xBVHI1eVA3OUp2SllHQ05fOUNvNmUtWTQ2bTJZZ3hsdTRRS2xxSFZvcks0VC1FYg?oc=5",
-      "publishedAt": "2026-12-01T21:27:31+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "조규홍 보건복지부장관, 간호학계 교수들과 ‘간호인력지원 종합대책(안)’ 논의",
-      "source": "서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWl0enItNnVOMVNpUlN1cnNTNkEtc1hvVXVLV0I5NHh4VDdTWnc0dE5SWmFOVVg3NHlmY3VIZk5xUGhGbmxHZ0QzcjVVc19lTjJYY3Boc3lxTDBUM0o0R1JCVjd3Z3VRbE5TZkx1d0ZVSXVEVGZfSUFWUjBEQmdTRjVaUTQ?oc=5",
-      "publishedAt": "2026-12-01T21:21:46+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "임상간호교수제 도입, 간호사 1인당 환자 수 축소, 방문형간호 통합제공센터로 간호서비스 질 제고",
-      "source": "서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTBZWWROUUNfLXZqQ1dIc3ZNTFUya0xmS01sWVlGSTkxVUxTVjVaR1ljdE1UUmxfSF82ekx1SmRaQ1BlVUYzdmdxVE54YllWX0pjOXlGYzdNMGNWTHUxM1lpZnR4WFdjQjUtZTJkUDdKTTkxcG1JSUthRWZNdHlCa3dhcVI?oc=5",
-      "publishedAt": "2026-12-01T21:14:30+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "[대한노인회 이중근]④ 부영에서 선보인 저출산ㆍ고령화 정책",
-      "source": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HMlMzbmwxMHhsQnpGSXVITEJ5VWNiTG5kWnk3TjFXVmNuUVgxcnZDeHFkMFlOUlo2THBIMzlia0xUOVpmWUtrWVpqeGNJS1hnZmlfUFR0ZjljQQ?oc=5",
-      "publishedAt": "2026-12-01T21:00:00+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "권역책임의료기관 중심으로 지역의료 살린다",
-      "source": "서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUgwNmFnMXczbzZ2REwzSkhYaWV4d1lCaEVWQzBhNGhIZ21XbE5HblVkaUVjWEttOG9yeTBrS1NLVG4tRE5uMWE5ZHV5V090UnBQMmlMS2R1em5oenZEMWYxbVBKZW11RjNMREFqeEZWTXFGVGQ4dHpkSVhtQVRQSGY1MnFTam5TR29ZTQ?oc=5",
-      "publishedAt": "2026-12-01T20:46:40+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "임강섭 전 복지부 제약바이오산업과장, 1일부터 김앤장 합류",
-      "source": "재활뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yMDFrWVgzTXBzYkVtM0pfOFd2cnNHa0hwX1Zic0NHSFhEZ1ZJU2xpbDc4WlpyZk1jZ2M4MERlRzhCNnh3Q3FmekxwZklSdTZVV2tvdEpaQ2NGVFF6THlwS05qa3hob2FZNkQ4?oc=5",
-      "publishedAt": "2026-12-01T12:30:00+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "[포토뉴스] 우송정보대 간호학과, 호스피스·완화의료 전문간호 특강 개최",
-      "source": "데일리한국",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VS0gtNF9SNER1RnM2RVdBYzMxRTFjdXh4MlFNWDVGcmZKeUZnaTAtU3JFeXNkamJvNk1SQnR4Tmh3ZjBKdjNmamJqeVYzV0dIOWVsLUREcVNWcUpWMVFMVkVET28wY1BLU0VyYW1qZ9IBc0FVX3lxTE84cGNid0xpMWFjSHdrV3psUklpLVNtM0N4Q2VGZW15RXk0Q1JteFZUdzZmdGxab2JoUjJ0RHdNd25kZWpGX1hpWmdkdXkzWVlNa0RTb2FlY0V4VWFtS3V3bkpadmM5a3MyN1BoM09xRE93bUE?oc=5",
-      "publishedAt": "2026-12-01T11:28:30+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "간호협회, 전문간호사 근거 담은 법률개정안 통과 촉구",
-      "source": "미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BamhiUFhMQl91UXF6MDFOOXhlN0M5QmNTY2ZPdTJNYmczOXE4UlhFb0M2NThDdTJkSzJaVnVoaFVzMlBubzFKTW90NGxzZklSR3dLLXBBQmw4Zm5GNHpiWWVB?oc=5",
-      "publishedAt": "2026-12-01T10:01:00+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "[데일리투데이] 간협·전국 간호계, ‘전담간호사 법제화’ 결의문 발표",
-      "source": "www.dailytoday.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PRVZHcWJaVVpWZWN1VnlrWmt5X1AzNTlRN1k4WEZ4NGpZZEpYdVJ2bEstM2tteWFFX25fSC1fdEZPcmNuZ2xmRXd3S3VNbmFPZ2wzWXE3cllwUQ?oc=5",
-      "publishedAt": "2026-12-01T08:48:19+00:00",
-      "category": "정부·국회",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "\"전담간호사 자격 신설·법적 보호 시급\"…간호계, 국회에 입법 촉구",
-      "source": "뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hdDByaDNrcldHUS13TThBLTlqTERCelczMXNoaVU3TWMtTUcza1VhQ0NDQ1VIcmE2WEF0ZUVSRV9xMWFTaXBYcTlqckw0TEZEVVE?oc=5",
-      "publishedAt": "2026-12-01T07:59:53+00:00",
-      "category": "정부·국회",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "간협, 서울역서 간호인력지원센터 알린다",
-      "source": "보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02b29sQlRDUzdhMVQ4X2tUbnRQaktMVkJIeC1yNHJ4aUFadXY0VnctWEtxRElLbUsxd21ZV3lIelBqTDhBUW1KcHZfREV5TEp2UGtjWlVyQzg3TzByRzBISkE2OA?oc=5",
-      "publishedAt": "2026-12-01T07:31:11+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "화장품 수출 정보 한곳에 모았다…복지부, AI 플랫폼 운영",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jNVZoc29UX2pERXQyXy12eDE0TmNtM3JVNEhzV0U2MTdVc0M2cEVyd3RkODkyeWdiVWxiQUhLOHN3aVBndl8wVU9ORUVLUVhYYzZzYU4ySl9rWVdNeVBhdnNXVHBhSVZmTjBaa2J3?oc=5",
-      "publishedAt": "2026-12-01T07:28:09+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "\"전담간호사 법제화 시급\"…간호법 개정 국회촉구",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90cGlDTlRJRC1yYkVIdXpkcy14aHFnR0o0MlhJVlprcG5Xb2FBMW1iNjc3UjJZV2hwM3UzNFVkYnZZY3NzRDY4Q00wUHNKVGdTdndJSTBqUDFZVTNTRkFiTdIBeEFVX3lxTE1RM19WSHpvaThpZEx2dHlkVlF5MXUwc1pfOUhLZElsZU1iU3lmcFFxb3hhZjk1Y2pfSDJ5bTF0eTk4WXNaY3pPM1VhNUxsUk9VbXJDYnpFZXQ2Z3ZuTmFWZ1d6bmE4NGVjT0tSS3NGbDJfZFNMYXl1Qw?oc=5",
-      "publishedAt": "2026-12-01T07:18:47+00:00",
-      "category": "정부·국회",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "간호계, 전담간호사 자격 법제화 촉구... 간호법 개정안 신속 통과 요구",
-      "source": "헬스이슈앤뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR1hweDI1MmZtbS1OR2M1SFI5VlZDaWRId19lVUo1R3FMMXV0REU1Nl9qSmRSTG1KX1B0dXlfajI4ejZvVlRHdU9ia19DTlNWU3A5andDc3gxM1hsak8wcUVBQ1RHU29L?oc=5",
-      "publishedAt": "2026-12-01T07:13:11+00:00",
-      "category": "정부·국회",
-      "contentType": "공식자료"
     }
   ]
 }
