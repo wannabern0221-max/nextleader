@@ -1,15 +1,31 @@
 {
-  "updatedAt": "2026-12-05T07:43:20.672320+00:00",
+  "updatedAt": "2026-12-05T20:28:02.672251+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
     {
-      "title": "얼마나 많이 진료했나, 응급실은 밤에도 열었나…공공병원 보상 기준 바꾼다",
+      "title": "“디지털 전환기, 미래 간호인재 양성 해법 찾는다”",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wQjF4M2tiOFhNRUZhODFUOUtfTXR3Z082UGF2eTIxNG5rVS1MTllxaThwbmpiTG84WDJ1SlBWRmV3MlJnbFVESWVyWXBXMGlGQUlMMEQ4Z3d6Q3gyaTJ5TVhxSXc1aFRBNmkzMlZR?oc=5",
+      "publishedAt": "2026-12-05T11:37:19+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "얼마나 많이 진료했나, 응급실은 밤에도 열었나…공공병원 보상 기준 바뀐다",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAydmJLdko0RW9vNjU5d1FXbm9xcW1lRkNLczVtQ1MwMGRDeWtJcm10Tk1jUWJ4TmthZWdhN1NpTXNYSmtiN3QyaVNpZlpadEFtRjJSZUFwcjdQOWlLT2tKd0FvWTAxRHR3dWpjbTZR?oc=5",
       "publishedAt": "2026-12-05T04:05:47+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
+    },
+    {
+      "title": "[청년발언대] \"약은 쥐여드렸지만 내일은 모릅니다\"…무료진료소 노숙인 만성질환의 '그늘'",
+      "source": "청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVWxMb285NjJtOGZ1RVVKZnZRU3Bsb2lJaUFJeUhlMzVoN2JSUGJoMTUyYkRUVTVWQTg1bXg5bGV5eU1ROXhlVC1LaXlWYlZ1a2JjRG8xVUJ0U29sWE9nQ3lTT0JsMEU?oc=5",
+      "publishedAt": "2026-12-05T04:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
     },
     {
       "title": "비수도권 지역거점공공병원부터…모든 병동에 간호·간병 서비스 추진",
@@ -33,6 +49,14 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sd3ZBY3Y3endTYXdFV0t6aWVKUWI4WWRfTkRKZmQ2ZFc2dzFhd2ZNRnZOZHpWaDNPZUhpeWhRSmhyY01fQnlVOV9vUE9taDNEYTM0azNwTkZUWm9ReGVReUw2QXU0N0d2ZGc?oc=5",
       "publishedAt": "2026-12-05T03:00:00+00:00",
       "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "美 성인 3명 중 1명, 의료비 부담에 필요한 치료 포기",
+      "source": "뉴스아이이에스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41T0R1dG83Y1dZSTBPZGtoYkw1anZzSUFZdU8yWlZtNzNwTlUzdW85YjVDY292OE5jS012T0YyRGZWRE9pRjBOTS1fSTRFdWdPRkpmcXdlZ1ZCZG5WQkZfeGVsLThtSnpVaDhLU1l30gFyQVVfeXFMT3c4VXJ0V3FxMUZGR0NWS0otbVVFSjg2YjRyMEZZXzlSVjlST2lHa2E2LXNnWVY2bno5Z2RmRjBnSC1KR00tZU0tWDJBMmRNZ3FoZ3F1bTVsdVN0MGIyN1RhVU91NWRIOF94c3NNdUR4N29B?oc=5",
+      "publishedAt": "2026-12-05T02:10:42+00:00",
+      "category": "보건의료정책",
       "contentType": "언론기사"
     },
     {
@@ -62,9 +86,17 @@
     {
       "title": "대한간호협회, 75번째 독립운동가 간호사 ‘김안나 선생’ 발굴 外",
       "source": "의약뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Yd2ZtVWlwZUFjU01MaUdlN0hDSzk2V2lVUnFVcXY4TEpsX052Ykhlc1B6NlU0dEY0TzdCSUdKb05LQ0xDbkc1RXRXX2w1OHNZZGdfbFBNN2RQZG5udmtGMTZ6YzRpcHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YVVpHQ1hKWkEtaHJCVzlmZVZRLW1VaGRBb1RmdXFEemRDaUdfNEh5eUxRbDFUUEw1anRrM3NrV3RNcXRyX2kyVHY2bDU0Vk9oWUp3bGtKQk90SkpMUndFV1NxamZJUUoz?oc=5",
       "publishedAt": "2026-12-04T13:15:57+00:00",
       "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "표병호·김진기 도의원, 양산부산대병원 찾아 감염병 대응·장애인 건강·재활의료 현안 논의",
+      "source": "내외뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ccmx0MnFLNmlvWDQ4bDUteEtJUVBoamswQ2w1VF8tRXg5QkctYWxPVEFkOHhMeUpHbXBJX2luc2ZJM09mbk91c2RfZGlpQi03a3BieDFhTHJZZGQtVnE1TXh4T21TcG5fMnBPU9IBcEFVX3lxTE9CNWkzVVo1eVdsS2NwLTNqVjgzM2xzUW9DaDROdlkwRlR6MVI0bmlKTUVaSzFyWGVVdEFpVTdiQU80UFJ4WTUxemxPRHVFTk1BS0VCV0NqaGE0dl9aOHNmUFEtM3JCTmF2bE5vbF9ST3A?oc=5",
+      "publishedAt": "2026-12-04T13:03:55+00:00",
+      "category": "부산·지역보건",
       "contentType": "언론기사"
     },
     {
@@ -73,6 +105,14 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xNFlZNFRSVHM1VGN0YUVwV3VOTThGVS1iZ19hZ3FWTzUxZksxdzU5dUV0bXRUUGhSWVFQTzhLWkgxTzlKQzNjbXRyUWRxdHlmb1hCcVQ2MlF5VzZ2MHRHeVlUNU1Kc1NEdmRB0gFvQVVfeXFMTlFCSThhUnRXcG05N3dPQU81NGZfY1h2SkdRbnFnajBHRHZGcFA4RFdUSGxhbkFUbjRjemx4NGFQckp0WnVQNkVQM2trZjlmOFJ2Mkd4UG52Z0UwWXhwWWxOWS1lMmEyS3hhbUtHd3ZZ?oc=5",
       "publishedAt": "2026-12-04T10:52:08+00:00",
       "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "독립운동가 간호사 75번째 발굴… 김안나 선생 표창 추서",
+      "source": "일간대한뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVRDdhZzFXU2VHZlp1QTVnbS1GMEdabVRlUmJKVEZrS0swWFI4VmFhZ3pDWEpvZERqcWFDd2R0OHFLWFJiZDEzWlRobG51VEc0S3V5enJCUkQwckkwTE0wTkVXc3I5clE?oc=5",
+      "publishedAt": "2026-12-04T10:41:00+00:00",
+      "category": "간호인력",
       "contentType": "언론기사"
     },
     {
@@ -124,6 +164,14 @@
       "contentType": "공식자료"
     },
     {
+      "title": "간협, 75번째 독립운동가 간호사 ‘김안나 선생’ 발굴…간호역사뿌리찾기사업 성과",
+      "source": "라포르시안",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fc09oNU9IbHg0RldhWTdxSDE1VmRsWHBfZEg3LVVkaklvSVlmSXdWcFh2MHhMdGdvc2VOcC1tYVIyZ2UzRGhRWFdxSWlGa1JieEN6cV9pMWYzSExkclR2YWVkQVVGQXFrb2JQVTR3?oc=5",
+      "publishedAt": "2026-12-04T07:55:57+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
       "title": "보훈공단, 지역사회공헌 2년 연속 S등급…‘언어폭력 없는 기업’ 인증도",
       "source": "서울경제TV",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DeGRjdDFTZV90MzY3VVFLdUcyQWF6dFlQbWdnVzJpX3lYODAxSlJhc2pYYW16V3V4enhqLWFwZmxBVVhYN2otUWhqeW5TREE1Qks5Y3NpNHJYQnFnMkVOSXpMOTQ?oc=5",
@@ -153,22 +201,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VdUFWS0NYSk5hYkctcnZpa2psQUpOYnR3MTNFWGNIVXA4Q09lRVZqYlAyNFNrZVZVN2RmeWdyTHFIOVFvczMyMWZVTXBscThMVU9XV3VPQTR2enhRdmV0ZU16R1lrU0NkME5qRW53?oc=5",
       "publishedAt": "2026-12-04T06:58:10+00:00",
       "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "공보의 제도 한계 되풀이 우려…지역의사제·국립의전원, 제도 설계 보완 과제 제시",
-      "source": "경기메디뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xcGF3NzM2ZVpDRE5xODVzeEFHb0Nmc081eXh6YWxEZHVOdUpaV3QxZElxcWxiMWpPbG5wRUZuZ2NrTk1zbGlPRHgzMndpVlIxa1dIMUE2aHFuTlhfaFE2cWd2Ri1HTGY3bkE?oc=5",
-      "publishedAt": "2026-12-04T06:32:03+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "경상남도의회 표병호·김진기 도의원, 양산부산대병원 찾아 감염병 대응·장애인 건강·재활의료 현안 논의",
-      "source": "경남도민뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZQXJoVTlXRVB6N0VnWXVweUlBejRrQjZjTHBBdm9TUklYdGdvTS1TTVZZWlhXRUVVaFlIM3FTenJKb2E2Z0h0VEdYRVFtczVjdmQ4R3Bxbkc1UEhSQ3U3Q0hPdw?oc=5",
-      "publishedAt": "2026-12-04T06:30:17+00:00",
-      "category": "부산·지역보건",
       "contentType": "언론기사"
     },
     {
@@ -248,7 +280,7 @@
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MVjlUYTRUeXBfV3FlX1JYektDUC13NUNnZFlGTVk1NnYtc0lsS1lBaHlEWGdxbXFFMkFTdEJ6VUF5cmc3UkJIN1hQQTVJLUUzeEVhYUI0bVFHWkhvSW9GRXd1ZzhHd2JpcF9JdVV3?oc=5",
       "publishedAt": "2026-12-04T02:04:47+00:00",
-      "category": "질병관리청",
+      "category": "보건복지부",
       "contentType": "공식자료"
     },
     {
@@ -324,14 +356,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "[데이터] 퇴원환자 연계 협약 219건 늘어…첫 서비스까지 걸린 시간은 공개 안 돼",
-      "source": "메디포뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzZXBGb2ZKSHhrYnNnSS1pbjBhSndXbVpPd1BZYXhneEpPcXNfTUlDZVZBVFRpTkh6SmxaZ003REp0aDVOWWxXWjdRX0ZQdldhM2xzRWtzWTJNYXZSYzlLb3lVMmE?oc=5",
-      "publishedAt": "2026-12-03T21:02:46+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "임신 아니면 참가?…간호정책선포식 ‘억지 동원’ 논란",
       "source": "JTBC",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DU29VMTJkSzZfUXk0SlhvVURqd2VRQWdZYUE2eHBGM054eGgxNHlnVTBRNnN5Y3VFTkowcjBiQVRUcUlVUTBXQjZrVVlka2xNYUJFTA?oc=5",
@@ -348,6 +372,14 @@
       "contentType": "언론기사"
     },
     {
+      "title": "[첫 야간노동 건강보호 가이드라인] 정부, 연속 야간근무 ‘3일 이하’ 제한 권고",
+      "source": "매일노동뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfYU5hWU16N1JKZEExRW9lRTBNMHoyY3duT2ZDSlppd2RFZ2MyU2pSc3V1MWxhamVybTV2c0M3NDRseDNWYWlDa0NlWDJNcG82cThaeHFZMnk4YWxwMkp4bTdZV01BSWNjLU1OSUR2WXE?oc=5",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
       "title": "대구가톨릭대의료원분회가 총파업에 돌입한 이유",
       "source": "OhmyNews",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3S0Q2N0toNjhDTS1ZRHZNSTNiY0VGQTdlMkc0aUt5dVFWV20tYzFnckdhWS1vZUFaMndGd0dIS1ZaSktfX3B5UW5SVDU4VG5KUnFqanZXZC1RazlHNDZBeFFXLUd6aEthenNaeVM2SE00bzhl0gF0QVVfeXFMUHdLRDY3S2g2OENNLVlEdk1JM2JjRUZBN2UyRzRpS3l1UVZXbS1jMWdyR2FZLW9lQVoyd0Z3R0hLVlpKS19fcHlRblJUNThUbkpScWpqdldkLVFrOUc0NkF4UVctR3poS2F6c1p5UzZITTRvOGU?oc=5",
@@ -360,6 +392,14 @@
       "source": "배리어프리뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15NHJGbTA2MDY3R0NRdFpCMkw3cF9Yc0lKZGp3Wm5tRnZYUVItSFhGZGQzUUloQjZ6WnpTOEtjbEhiS1ZBLUFUdU5pdzB1Yl92eFo1TFBVV3oybjg4Rmdaem1QM09iYTJqQnlTZXNCYkROVnc?oc=5",
       "publishedAt": "2026-12-03T07:26:32+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "내년 노인일자리 130만 개…올해보다 14만 8000개 ↑",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mYi1SbEFjRzVtZjR0RWEtbmZvUktnU2RxSkkzbHJFa3RvSGFZanJsVGdrWDJSTGg3SnA0bHV6WTExeHdzVzFrQU5fMmV0SkkxczhCRFd1YXdINWJJYVZ6Q1FfTkhnOHZncnczd3Jn?oc=5",
+      "publishedAt": "2026-12-03T07:23:43+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
     },
@@ -442,46 +482,6 @@
       "publishedAt": "2026-12-03T04:46:09+00:00",
       "category": "환자안전",
       "contentType": "언론기사"
-    },
-    {
-      "title": "[2027 정시/대구가톨릭대학교] 의·약·보건 특성화 넘어 AI·로봇 등 첨단산업 인재양성 선도",
-      "source": "한국대학신문",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scUhoWm8xekNVLUstVlJuRkd0NU9OMXJOUEJUSUM4RmFmU2RwV0NnSTZXNTktejFRdEIwYk9lTDRvN3lwN0lxU00tcWFhQXRCb0V0d3p4ekdoU2xJTkJzSkw4UkNuZw?oc=5",
-      "publishedAt": "2026-12-03T04:44:37+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "내년 간호사 국시, 문제지 못 가져간다…안내면 부정행위",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yN0h2Ym9aMVFtNUxxUk95SFNxNExMZ0lfS1k0Rm5ST1N2S0I1VW9KTC0xQjllaDBkRnhhT3lYSGRxSXNQQlhEMjhEUTJDT2htb25ORlJwNXpfYWN6Q0lFTE1tb0JvTU5rWEZGSUtB?oc=5",
-      "publishedAt": "2026-12-03T04:34:45+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "장애친화 보건의료기관, 실질적 이용 확대 해법 찾는다",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FTDlfR1R5VTIzTHNZYzM3QmZWbEZSSnFWblQwOFc1MEV4MV93NF82WkdEb2JiNFRpYzhuSXNkSHI2dDFnaHNqX29FZzdaR1c2cUFNczYtN3ZtUlcweVl3dDFnSzlsdGQ3TXdGbkJB?oc=5",
-      "publishedAt": "2026-12-03T04:33:47+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "[스코어보드 대상]이수진 \"돌봄정치로 국민 건강·생명 지킬 것\"",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pdk1FWkhlY1BLRzNmSTYyLVJNMk1kTmttZ3ZVeC1SM29zSy1TUTJzWnRZQkphbnZzMUljSEdpbFNfWUh6cmJlWDhlZWliYmh4S1dVSE9UczVxOWVSWXpCYUprUDY0VGJWLU43WE9ZZlR1d9IBckFVX3lxTE5pdk1FWkhlY1BLRzNmSTYyLVJNMk1kTmttZ3ZVeC1SM29zSy1TUTJzWnRZQkphbnZzMUljSEdpbFNfWUh6cmJlWDhlZWliYmh4S1dVSE9UczVxOWVSWXpCYUprUDY0VGJWLU43WE9ZZlR1dw?oc=5",
-      "publishedAt": "2026-12-03T04:29:07+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "지자체 복지사업 사전 자문 만족도 90.8점…현장 방문은 94.7점",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTmlpblNXSlFiZFgzb2hLajdNOUZPRVV0M3JCYi1fc2t0MWo2TzBZeDBFZ2tvYTc2NTViSTlfQXowSDVsQXk4ZndrS182MW1zQlMxVTFSS18tc0xnWUtENXNwY2M2NWpSQ0Zvc0dn?oc=5",
-      "publishedAt": "2026-12-03T03:31:16+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
     }
   ]
 }
