@@ -1,8 +1,32 @@
 {
-  "updatedAt": "2026-12-06T07:29:12.892044+00:00",
+  "updatedAt": "2026-12-06T20:29:12.736319+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
+    {
+      "title": "포괄적인 개혁을 통해 능동적인 의료 서비스로 나아가야 합니다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONFl1M0MxNzE0a3BfWGdTX0lWNXNNVGw0SFg1b3lpZ1RERkNNaVdiV3phV1VhbEpoaHo5eFAybUEyWlh4R3lXaFlTQjhCd1BMU1BDUGtxYmViTnB2N056QnQ0UjB4OFhGbEJRME1NTEFIYXllejFUd19VNloxbEN1Y0k2RTFrZUU?oc=5",
+      "publishedAt": "2026-12-06T18:19:34+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "ICN “간호사 인력난 해법, 양적 확대 넘어 역량 교육 투자해야”",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53eHZzVDVzLTlpel8tb29aTnFSb3ZyYkp3bVFZenI3TXVzaTBpa1gwM3JSMGczdlJmZmtHaUpuQ01FQ0F0RnpkTjBOb01XRnQwTjdEM1dmSmZ1M3lCZzlSZEFtSWl3X3UxZ2pZY0xB?oc=5",
+      "publishedAt": "2026-12-06T08:19:46+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "쿠팡 '온동네 케어', 전국 8개 도 방문…내년에도 의료지원 이어간다",
+      "source": "www.thepowernews.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmRW5fbzBsYTJLRHVTaU9lOUVMVFgySFBaaDRIYlhYY2U0WXQtTk92WVN3RF84ZWxBak5xN3BrY01YQnZDd20tLU1KRmdiQThtMUtNTFhlLVg5NFZualEtZEs3RmNXbFlXZzdoazR5QzNDa0JKUmNGRmxVMGVmZw?oc=5",
+      "publishedAt": "2026-12-06T07:36:08+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
     {
       "title": "이탈리아 의료진, 로마서 시위 예고…공공의료 예산·인력 확충 요구",
       "source": "메디컬투데이",
@@ -46,7 +70,7 @@
     {
       "title": "[청년발언대] 위급한 순간을 위해 달리는 119, 비응급 출동에 발목 잡히다",
       "source": "청년일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QSFNuOW1weGVXbnpQMFdQY3NhUExvTVplVjBzdlJMMk1DeW95WmcwdEJuUDlUZkJNYllXMXE2dmZSTDZ3WE5ETFFKNVNKUzlYcVZzbWE1ZTgxNFhIa3RpWm9uSHhyZlI2Smc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyaGZfVWVPbUZqSXVBTmpNYkNWdmZtYURlY255bXlNalY0dkw0LXFsWVRLZ29GUE9YVkV2WnpGcDdULXNyYTZNMUI3UUJkQzNZMWEzQXN1cGxJSU9GR2lGem5kbmtiVEU?oc=5",
       "publishedAt": "2026-12-06T01:00:00+00:00",
       "category": "간호인력",
       "contentType": "언론기사"
@@ -80,14 +104,6 @@
       "source": "문화일보",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EU1ExcjkxSGE3dkRuMnp3Qk54ZnZTeV81YUpCRFVmWkFsd25RcEM3M0U0blZXNU1Wa1k1eXVQczNGSGlMRGR2UzNSSWFBcWZt?oc=5",
       "publishedAt": "2026-12-05T11:19:17+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "보훈공단, 지역사회공헌 인정제 '2년 연속 최고 S등급'…언어폭력 없는 기업 인증",
-      "source": "국제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSTFZMYjU0dmFRbmVIRlY0OEg0V1dCamNLb2M4bGtPQlYxeXZBXy1Tckk2d2hweS0yZHdEdmk2OWQzaXAycDNjZy1abG10SXlBcXRxQkF1Z0JvRDZTSC1yVEdtOFFtRUJQN2xhSDFn?oc=5",
-      "publishedAt": "2026-12-05T10:35:13+00:00",
       "category": "간호인력",
       "contentType": "언론기사"
     },
@@ -176,7 +192,7 @@
       "source": "데일리메디팜",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02eEZETGVPUjU2YkgxdG9rT0JsbHdPRktWS3VrczNOUDZYUkdtRTk3eVBLM0ZfbEh6ZkVFR3BhclplOTByRUFoRlJ1d040eFpKTW5yeVFnY3YtTW5FM2tZMERDYkNPQ25yLURYNXhR?oc=5",
       "publishedAt": "2026-12-04T22:31:35+00:00",
-      "category": "간호정책",
+      "category": "간호인력",
       "contentType": "언론기사"
     },
     {
@@ -222,7 +238,7 @@
     {
       "title": "카테터 드레싱도 진료지원 행위, 국가자격 생기면 일반간호사는 어디까지 하나",
       "source": "서울일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5meG83TGt2UjBQZkZFbEplQTJvZUdIN29EMmFrdF9oeGNZeXFwSmlpSkdBaHh1TEJxemZnS28wUVZUNDUwMkZKQ0EydEpoZ29pTUpFbUtZOUdlOFpxdzlVbXRoYTFSS3JRM3dIOdIBb0FVX3lxTE90YllOeWp2Z1VKMlJtZFVNVUFqLWFLXzkycHNJekV1VEtROXhMb00tRHRuSDhONWdQSHpMWU5va05RMmtWaUdITWI3NzBXRVlnSTlUYTVkRmpXLTlLMHVPQWlvSTFjYzJPeS14NVBWWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WakFqZ2NQVUp2V3V4S0toNHREZ3JxM0VSWW5hU25LRGYtNzR5UTM5UF9OeU9vZFlvd3hDS1hFWnBucnMyZkExbld2UnRSQnE1MXNPZFB3X1dlTnZTdHRxTFpURFNHWEp1aFVJ0gFvQVVfeXFMT3RiWU55anZnVUoyUm1kVU1VQWotYUtfOTJwc0l6RXVUS1E5eExvTS1EdG5IOE41Z1BIekxZTm9rTlEya1ZpR0hNYjc3MFdFWWdJOVRhNWRGalctOUswdU9BaW9JMWNjMk95LXg1UFZZ?oc=5",
       "publishedAt": "2026-12-04T09:25:21+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
@@ -348,10 +364,10 @@
       "contentType": "언론기사"
     },
     {
-      "title": "나이팅게일 선서하는 간호학과 학생들",
-      "source": "뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSUlRsRTh5RTkzdnhkWE5DY1NUVWFsdmdYQmNjQW42MHFLWFQ1RzFRd0ZpX3ZfemczSGZocHFLQ1JFeHZLNlpkblJPSQ?oc=5",
-      "publishedAt": "2026-12-04T05:53:51+00:00",
+      "title": "75번째 독립운동가 간호사 발굴…김안나 선생 표창 추서",
+      "source": "메드월드뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05VWtQV28wcTZBSmd4OVBjY1RFNW92ZUg2QUdvZEVUZTA3TVEzUURjdWlzQmp4elQtUXFMVnJhblNkR3cxQmVBVHBabzlkZHFRSnpxaXJaZVpQeTFFbG11cmFROG1yTkJvZ3NhbE13?oc=5",
+      "publishedAt": "2026-12-04T05:54:39+00:00",
       "category": "간호정책",
       "contentType": "언론기사"
     },
@@ -368,6 +384,14 @@
       "source": "의학신문",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tMno4ZXR1S2lkTXVNR09IUUh2T1BhSE9EUDVjLU85T3FSUGJOZUFtUGpNUVlZOGlubmZ5TkcxMUVxY01HX0xhVndKa3RPcDY3RG1GNEtoMnhlRXktVW52N0UwdTctaWNKMXc?oc=5",
       "publishedAt": "2026-12-04T05:29:46+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "도수치료 급여 기준 개편…내년 1월 전산 시스템 적용",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OLVNTdlotMWNNV1p5U0IzeTlWRTFqQzZXOVZwX2R3RlRtQ1pjOWxLWmVNOUc1TG44TXBETGFITWItejlFb2g3S01SRUU2cG5UVUJ3d0U2QUFsVWt1QmxoQmtWdXRPbnNYVXlBRkJn?oc=5",
+      "publishedAt": "2026-12-04T05:28:46+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
     },
@@ -452,34 +476,10 @@
       "contentType": "언론기사"
     },
     {
-      "title": "전담간호사 국가자격 신설 논란…“일반간호와 진료지원업무 구분부터”",
-      "source": "현대건강신문",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13RXNOSGxHdGdhOXRKV3JFR254bU1KNXFtZVdCVVZHaGltMVNPVjRrTW1KcUtNOUo0akNsSzNFOFlNNUNwX3JnV2V3a0FneWVyU1VnaEZB?oc=5",
-      "publishedAt": "2026-12-03T23:19:00+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "의료질평가 13년 만의 대개편…2028년 종별 기능 명확화 : 정책",
-      "source": "의약일보",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3MUt4Ty0zY1A4SVV6TjFrQTR5OThtSDVhYmRfV0RQbU0zeXE4Um4yR1czaF9tWTdtaHNXSkpqSXZVc0g3dzVKX0dRX19XY2pjSmpLbA?oc=5",
-      "publishedAt": "2026-12-03T23:06:00+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "대구한의대 간호학과, ‘AI 활용 의사소통 훈련’ 연구로 전국 학술대회 우수상",
-      "source": "경상매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05Q1VUa0pJLVY1bnNPWDA5WkljSHdfVUwzNF9Hb016OGVLZ0R1RlM1bERlMHpVcGhqNUZiallCOTBOLTFNdzEzcE1WV0U2Z1MzOVFYdnM4NGJyVFhER2JJ?oc=5",
-      "publishedAt": "2026-12-03T23:00:00+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "전담간호사 제도 안착, '전문성 조화'에 달렸다",
-      "source": "후생신보",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85QTN6eFRrWG9HdG1zUHdxSmpLeVBrVHlXY0xDZUdwMXJ2V1Vwb1FDYXpyYnF0eFVSU3VMTGZsbDRmT1BU?oc=5",
-      "publishedAt": "2026-12-03T22:00:00+00:00",
+      "title": "일차의료의 현장, 모세혈관 역할에 주목할 때",
+      "source": "의사신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GR21HalNETm9Gazd5bWFvQjlmZkRBb053UjNMY1JHS0NXR2s1X3VPcFcySUYtN1hPRVhBeThXLUZIYy1ZckpLTUpUM09GbUZPLVV3UkxicDBUZktxai1QYl9YbzZtTzNjbkJXUThYVQ?oc=5",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
       "category": "간호인력",
       "contentType": "언론기사"
     }
