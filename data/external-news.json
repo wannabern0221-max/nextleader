@@ -1,8 +1,48 @@
 {
-  "updatedAt": "2026-12-17T12:59:58.922552+00:00",
+  "updatedAt": "2026-12-17T22:02:42.133906+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
+    {
+      "title": "13개 전문간호사 자격만 인정…현장에선 ‘찬밥’ 신세",
+      "source": "후생신보",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqUldnRmJtWTRyTEZxZk9uUWpDOW5HbXFHNFZoN25xMTN5aE4wNFZtUVh4SHV4OVYxRmRkd2wzQ3lPRFdO?oc=5",
+      "publishedAt": "2026-12-17T21:33:00+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "WHO가 짚은 韓 건강보험 50년…“치료 넘어 예방으로, 재정은 더 가치 있게”",
+      "source": "쿠키메디",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBWUw1UDd6MXowU0kzZ3FPQ3RPdHpVbkpVakx5WVk2em9NejFZZ250d2ZraFhNTFlLd181VXBEbXUtM0dheXRvaW9IRXdMWm04XzhreWxtLTZhY2QtNVZTbW5yOA?oc=5",
+      "publishedAt": "2026-12-17T21:00:05+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "간호사 국시 ‘총점 60%·과목별 40%’ 합격기준 없앤다",
+      "source": "뉴스더보이스헬스케어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95Y0FaM2dZWTBxdWhidzNUMWZfRnRGRTJEMHN4bm9UUmR6MWxvbC1fVzBMM2Z6QTR1VlE3V1lHaXQ5NzY1cmVNVENoelpvSG5jWGdDSHJhNEVRcVNfbnh6Sjg1VnZWbTIyRVRoOTFZVQ?oc=5",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "대학 꼴찌, 감사 렌즈로 간호사를 간호하다",
+      "source": "국민일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OYTFKT01XRFRLRzBWd2RySE1BLTFoSjduVVBNbTljdDFrVURKbEYxcUJwNGRMaXlJdEpjXzhhSk1yV2ZCaGw4ZUFobUlMbkRQTVRiR2Q1RFk?oc=5",
+      "publishedAt": "2026-12-17T18:05:00+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "복지부, 내년 장애인 통합돌봄 지침에 장애 유형별 표준안 반영 추진",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4OWZVQ1hIOXR0YlMtdkxzS2xtTlpDdTl5dDNqNHpURUFBbWFvVzdlY1FKbk9ibU50WGEyVFBkNXVBcTNWMG5zZ3hnNzdIYzNROUg5S0x1cnhON28zcVFGdU1YSlE?oc=5",
+      "publishedAt": "2026-12-17T15:59:00+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
     {
       "title": "건양대 간호대학 노기옥 교수, 3개 학술대회 우수논문상 휩쓸어",
       "source": "현대경제",
@@ -60,14 +100,6 @@
       "contentType": "공식자료"
     },
     {
-      "title": "남서울대 배지영 교수, 보건복지부 장관 표창… 국가 통합돌봄 발전 공로 인정",
-      "source": "충청메트로",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41dkVVVmV5ZXpfUHR5MEdLYm9saC1VODhjeWJrQnYtbTJpQjFFQVNRc0NmcVpiYklTeVdKdXRSbS1lTmhNUVFDRHd1RHlhT0I1RUFhaEJvQ2IxUURnaDI2ZXRnSHlYNUNwemow?oc=5",
-      "publishedAt": "2026-12-17T05:44:15+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "부평세림병원, ‘제1회 대한민국 미래의료 혁신대상’ 진료혁신 최우수상 수상",
       "source": "브레이크뉴스",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8yTzhORlEzQkZ6TnlLWDgxZFBpeTRDUUJmdWIwLV85Tm1OX0ZYSC1ldWRJVXl0MUVnWkw5ZmZiZzUwUQ?oc=5",
@@ -88,14 +120,6 @@
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FelprNDI4b0N6enBpODRfM0I2cWZtekY3ci1jQi1ZNTNRdUNEdk0wZnhScTZtTnpMREp0Um1LUXBOSjNjRlBrV0hEenlOX2k0S0wySnFUMTZPdVpubGN2NDYzWFkzaE5jUVF4X3dB?oc=5",
       "publishedAt": "2026-12-17T04:19:01+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "2027년 의료 AI, 기술 혁신 넘어 의료체계 재편의 동력으로",
-      "source": "라포르시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1feVZzclNBSkRkTGpnWFlrb3IySVdRa2tkRWRBSmhxZ2hkeVlmdmZzSTZXRUZsLW5pY3ZSeHRGLVh5T2VHNGdJMTRCSHdVR2FXcjNYcEZXQXlCdE9WRjF2VTZDSWJtNjJfdmdSTA?oc=5",
-      "publishedAt": "2026-12-17T04:15:00+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
     },
@@ -288,8 +312,8 @@
       "source": "뉴스더보이스헬스케어",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OeEJUTHlpc1M4cjh2NnZUOVdMV2VUSVN3eV9oTy1Qb1NtZkozdVNteGtPcjZxUXF4ZGc0SHJSaDhCX3JpdUI1R3BkSl9sUXJadkhKcWh1VTNpVFdkWVF2TnJ4N3gxTVhGYUFCUlptUQ?oc=5",
       "publishedAt": "2026-12-16T21:00:00+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
+      "category": "정부·국회",
+      "contentType": "공식자료"
     },
     {
       "title": "\"실무형 간호사 육성, 대학ㆍ병원 ‘공동 거버넌스’부터 세워야”",
@@ -345,6 +369,14 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVHNRaHNUZGJHVzJjUDVrSjBVOTRCaEFCX1ZrS3phcWk1cFRJRnpqcnRIUGpGZlVUQnNtaGpraUxuQWZzTHBmNHQyZlB2aHRPUFV3Z004QUFlXzFzRkR5b2tFZkw2ZTNrMHF3TA?oc=5",
       "publishedAt": "2026-12-16T12:17:31+00:00",
       "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "부산 영도병원, 간호·간병통합서비스 성과평가 3년 연속 S등급",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xcnRyVVNrRWtRMVVaSzBzUDlJbkgtRFhHNWd3aVIwTGtiX0FHTDVLU3dHc1U0Ykk4S2I3SXFFTW1jRmJEVUctVThNQlhaRm1aMTZfWmVfLXZ3RlBYendN?oc=5",
+      "publishedAt": "2026-12-16T12:01:27+00:00",
+      "category": "부산·지역보건",
       "contentType": "언론기사"
     },
     {
@@ -428,14 +460,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "윤지영 시의원, 해양수도 해양강국 포럼 참석 “해수부 기능 강화와 부산시 해양정책 권한 확대 병행 필요!”",
-      "source": "경남포스트",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zamJselZvRUlWaVVsV2h1eWlFRVZFZkxBYVdya2dmazVDQklLTHRxSGI0Zld3X3NZdlF2NWxvN3RRUDl5NUV2UXVyV0ZvaG5O?oc=5",
-      "publishedAt": "2026-12-16T07:43:00+00:00",
-      "category": "부산·지역보건",
-      "contentType": "언론기사"
-    },
-    {
       "title": "남인순 의원 , 외국 간호사 면허 소지자 질적 검증 강화를 위한 「 간호법 개정안 」 대표발의",
       "source": "nbn 시사경제",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KVk1ySjBHZk5VQWxfU2QzNDdROXlWck5kcG9fajVGQjdDSndpZTgwNHpjUE9RcXUxOWZ2U0dqYTk4Y1VEbEtJVTFPQXRMWDNjbmtORXFlSDk5RzBYVzJSand1QzI?oc=5",
@@ -458,30 +482,6 @@
       "publishedAt": "2026-12-16T07:27:01+00:00",
       "category": "질병관리청",
       "contentType": "공식자료"
-    },
-    {
-      "title": "복지부 “2055년 건보료율 19.2%는 공식 입장 아냐”",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KMEJRXzVmNzNRaEdJTVpkRlBZTWVYQUVaNWFPUkVsdUxJOTNWcnVwZ19yMEQ4TUU4dlNKMU5sV0Q0QlNmamVrTklib1BKRkRVYmtWLTJOOVlRM29hUmxYdUFTNzNEVkluMDlqZ0Fn?oc=5",
-      "publishedAt": "2026-12-16T07:25:08+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "복지부 2차관, 시도지사·시군구청장 자살예방 강의",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlanJmQnlDaWE1S085d09TYVdkQ2wxNW5ZRUhSOXBfQ1ZyT2RHMDFIVWtCcmhYNG85UUJ5dkwyWTVkTldhaVBCak0tM2xqXzJ6N1FQMWVhWkxLdHpWb2dJNExRZnc2dXQ2YkY3QUx3?oc=5",
-      "publishedAt": "2026-12-16T07:24:12+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "건보 곳간 2029년 고갈 전망인데 … 보장 확대 속 재정 관리 '공백'",
-      "source": "뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWnE3NUNnekU0ZjhielhEVUdrTi1KZmFwSEY1YUdzOE1CbWtCb3F2UWd3a2N1bVByZkptcnpGTVZCTkpiVEtVZjdnVjllRmpUT3lLN0VMQ3FuY2N5UmY2OVUyQW5FOFctQVFWZ2FyOHJBd0pCN1hHOXV2d9IBgAFBVV95cUxNWUNqd2thZHg0eWxxMlRhSnFfY1ZoXy1fYTk5b0ttSkVkbHBuWHphLUJhQWJVT0Fla0UxYlRlVXVFSjdaODkyMmdrdlJza0hUeXYzT2hFR3pxMU1qYnhWZmtxMVJ0ejI3SnB0UTRubFl5YUFraGR5OWN4dHZ0a2VKbQ?oc=5",
-      "publishedAt": "2026-12-16T07:20:52+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
     }
   ]
 }
