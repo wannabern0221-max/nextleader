@@ -1,16 +1,8 @@
 {
-  "updatedAt": "2026-12-19T17:02:15.079665+00:00",
+  "updatedAt": "2026-12-19T21:15:58.490964+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
-    {
-      "title": "간호사와 영상 상담한 뇌졸중 환자, 응급실 찾은 비율 낮아",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Y1NXSzhZMXZ2b3lQZmxkcER2SUpYR1p5R1NuUTIyeUVfQTlkd1V1SUx2LUVEMExxVkZHaGhLT0ttNExmaWlsbmdEV1pnQ2xkWUVMdlpoLXpmSVBwWFNTNXJ3ZndqanVZclJXTXl3?oc=5",
-      "publishedAt": "2026-12-19T11:00:04+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
-    },
     {
       "title": "세종충남대병원 61병동, 임종간호 개선활동으로 우수상",
       "source": "간호사신문",
@@ -34,14 +26,6 @@
       "publishedAt": "2026-12-19T06:49:18+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
-    },
-    {
-      "title": "수원시, 의료기관 23곳과 퇴원환자 사례관리 연계",
-      "source": "메디포뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82dnlqamNnMlpEdlhpa0JCRE1iVkczQXlNdHZvSjVPZ2xrenVHcjVWbjVDNmZfUFhjLWIxLWp2a1NDd0ZwNnB4ZDhmdS11dU5zVnVGU0hPa2pneHlKUjVCMXI5cjc?oc=5",
-      "publishedAt": "2026-12-19T06:02:47+00:00",
-      "category": "부산·지역보건",
-      "contentType": "언론기사"
     },
     {
       "title": "경인여대, 동물보건사 양성기관 최고등급 재인증… 인천 유일",
@@ -100,6 +84,14 @@
       "contentType": "공식자료"
     },
     {
+      "title": "인천나은병원, 강화군 장애인 검진 유소견자 대상 ‘자문의 방문진료’ 실시",
+      "source": "재활뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HenRoNU9sNVZEZTJ5eHUyRnZIUjRzUWVpWFhQV1d5R0xYYjFWbzNRV1czZ0JGRC1XQ2Y3cXFZNHZ0MzRFM19MWnhaS2Q0UkRiZENmVUpkTW43UFdpeU5NRHN5bkx5MnN3ZE9R?oc=5",
+      "publishedAt": "2026-12-18T21:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
       "title": "[이기자의 메디컬나우] 차기 제약협회장에 ‘권덕철’ 전 복지부 장관 하마평",
       "source": "시사저널e",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05UWdNOUEyLVNOSGRhSmVuVFJlN1F5T1FlcWJWOFBuVkRfYlNwX3BrTkVDYlA3U09JS2VmMk5HMy1seTZPYVhPRzVmSTJ1anlIVGMwWl92VDFQX1RPS3BRMlg5TEdtY1BacUNMdnRuTzFrZ9IBdkFVX3lxTE1RUVhDUF9BcDYxSE9tMVVMVjdIcXpoa25PY2hjazhtVkljVlBVSW5aS3pIT0hvamFGbkNxdGVvM3ptbklkSkZpWGNpZHhDcXd2SE9ZMGJsZWoweUxEYkt1SHBhdzlPUTFTMllIN2pDZkh4dk1wM3c?oc=5",
@@ -132,28 +124,12 @@
       "contentType": "언론기사"
     },
     {
-      "title": "한국건강관리협회 서울동부지부, 지역사회공헌 인정기관 5년 연속 선정 外",
-      "source": "의약뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zbG9GcHdOeVItdlZsc08zLU9QMzBTTTlBX0ZFV19rNFZKY1NMMHhhQVhCU0poSnllRVF0VGlMcm84LU9jQy1MNTZCbmpSaWNVZEhaUjA3RG0xaVZXTTFDc2dKT3hmWTQ?oc=5",
-      "publishedAt": "2026-12-18T09:18:11+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
       "title": "아세안 10개국 보건 담당자 19명, 한국 보건의료 데이터 연수",
       "source": "메디포뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pNEV5QmEwYVpsTXE3MGVrY3pJN0N3ZkpmeGhLRDlxaDItMThCbENaUVQ4bUxUN1p2bjZPRzIwYWU1SFdJVnQ5bEZkTWRmbWV1ODhCd1NoVkg5czd6WlloVmFKVXM?oc=5",
       "publishedAt": "2026-12-18T08:10:25+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
-    },
-    {
-      "title": "인제대 간호대학 부산백병원 동문회, 모교에 발전기금 1500만원 전달",
-      "source": "CNB뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jbWpZM0NJSDhGYndRaHB5eEU3M21XYzZPdm1feGFTNnR5ek9NYndCeWZYT1FfZ0ZSYUl5MG9LZGV0Wjh6YlRvSGtTZEJ6SXJSWVljODJsalFucUtnWmlTUUQyT015SzNLQVow?oc=5",
-      "publishedAt": "2026-12-18T08:07:54+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
     },
     {
       "title": "세종충남대병원 61병동, 임종간호 개선 사례로 구연 우수상",
@@ -180,27 +156,11 @@
       "contentType": "언론기사"
     },
     {
-      "title": "원광대병원 `제6회 간호사의 날` 개최",
-      "source": "브레이크뉴스 전북",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQ3BSYUYxcXA2aERfdmg3bUxpcEZXTVN4eVhJOXc1Nnh3WkZLR1pmSWg0cEhvX0N6OU5Gci0tQUFqYlNFSF9XRnhkLUtKYUR2ZjNnLWI2UnBEOXFlcGhjdHJHZVJPaEJJdU9F?oc=5",
+      "title": "원광대병원 '제6회 간호사의 날' 개최",
+      "source": "브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hVXl3R2tEVVVldGJOcTV1VTczVzh5eFplRWMyMjRmZVRwVm5vMlJCYlhSaENPNWpoN1YxUmhCRmtRQQ?oc=5",
       "publishedAt": "2026-12-18T07:24:00+00:00",
       "category": "간호정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "인제대 간호대학 부산백병원 동문회 발전기금 1500만원 기탁.. 누적 2000만원",
-      "source": "베리타스알파",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11THI3WHRmN3EzSERST2R4WjFOWTdBOTlOS1dYbEJoaXg2anZ4RUp6LTNYSkE3RU1UQWVtT01LamprU3BUSHBqdkM3TnhYRXFobUgxTXRhVFUyQy1Yb2RXOVY4NUNkMmhjNG9KbA?oc=5",
-      "publishedAt": "2026-12-18T07:20:54+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "원광대병원, 2026년 간호사의 날 ‘간호 愛 반하다’ 성료",
-      "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IVHBLUV9na2J6ME50OW41N3N5OXJCM2tsNzBjd2tGeVJnMkFyZHJBS1h3MXg4ZVpGMUJSMUxDc1piMlcxbFZQS05nWGF0bVhpZFIzUGZ1WU1zNlp0OFV1dE53U2pEcGwyX1E?oc=5",
-      "publishedAt": "2026-12-18T05:53:14+00:00",
-      "category": "환자안전",
       "contentType": "언론기사"
     },
     {
@@ -228,27 +188,19 @@
       "contentType": "언론기사"
     },
     {
-      "title": "한국QI간호사회 가을학술대회 성료",
-      "source": "후생신보",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGFWcWo3QU5mRmIxYVFyOUxTUGlmNHk4bnJOdTJLZk84NVZ6SDNaX1U3YzliRjI2N01odmcwMFVncGJLaTA4WHU5bWVnWmpsclB3UlRYc2RPcG9ZLUZCcG45elZmU2xwU0NRUFhxeGZHaDBlWWhKM3ZZSXQ1OWZOZmFxTjVCQkJZWUVuNG92ZHZMVGdCT1lfTEFtM016T0tOVXM5cTA2M0dfbDFRTXRnSnJ5N1k2ZjhtSmtTOW9VdkVhVFNP?oc=5",
-      "publishedAt": "2026-12-18T04:06:00+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "인증원, 의료기관 내 환자 자살사고 주의경보 발령",
-      "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxWVVnSV80WGlLNzdjUTNWOExLWHdPU1R1WlBKcHRwVkFtREUyYktFYUh1M01WQUJFajVQUWdfSXU0TmVrcENrc20xY0xsLTRUczBwaEtlNHNlQWNlRDlFRGQzOG1wRmstQXc?oc=5",
-      "publishedAt": "2026-12-18T04:02:55+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
       "title": "[동정] 해운대백병원 조현진 교수, 부산시장 표창",
       "source": "메디포뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fdWNiUmpqRlRCRE50cjQ3Z2FQbmpTRlp5djROWTlFV0FTdUhvbTJ0NjNrYkdaeWJMZ25veVBKWVJtamV5MnZOeVFxTjRERG5BYVlVRTZQb09NcjAxcE1mcXRXMm0?oc=5",
       "publishedAt": "2026-12-18T04:01:51+00:00",
       "category": "부산·지역보건",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "간호사국시, 고정 합격선 폐지…‘심의委 결정’ 추진",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQTlkMWMwc2lTWnM3ako5UmVCM1JCaUNnWkpZUloyUFVTcTZjRlBKR0FIUnFnRmZvVkVVRWpVVGFRaDVKMmpEcFNCWHFtdWExdEdTelJ2UDNMMTVud3J6VzZYRUhjbDJ2?oc=5",
+      "publishedAt": "2026-12-18T03:41:59+00:00",
+      "category": "간호정책",
       "contentType": "언론기사"
     },
     {
@@ -292,14 +244,6 @@
       "contentType": "공식자료"
     },
     {
-      "title": "임상시험 중단해도 의약품 제조 기록 5년 이상 보관",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1UzBHZDY0OHJOS0g1dDZab1A5WXl0Vnk1MG1Nd0pKeFpmUVdkZF9Ub3BfYW52RHVsLTV4ZzI2ZkR6ODR3RmdRWGFETWRWdWhlbENiZ0wzM05ya1dHd2tfdExmbE9sMlVjVG5ZUHZn?oc=5",
-      "publishedAt": "2026-12-18T01:45:38+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
       "title": "적정인력 기준 법제화 추진…병원계 “인력난 외면한 이중규제”",
       "source": "후생신보",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oeFBYRnZ0Z18td2dHb3hxTVdNeHdEYzNtNVBhbUhaYjBQc1dTU3cxRF9McE5JWkp3ZjVsY2tnc0psTF9tSXc?oc=5",
@@ -314,14 +258,6 @@
       "publishedAt": "2026-12-18T00:51:47+00:00",
       "category": "정부·국회",
       "contentType": "공식자료"
-    },
-    {
-      "title": "[이슈] 긍정 간호조직문화가 환자안전·재직의도 높였다",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tY1A0SV9FSmt4Z091dHhka252MENmZlAtQktxd1JqdXJDaEYwMDA2b0FYWVFLbGpLZTdZaVI2TEwwT3ZPSnljcWQtd0hTdzNYdEdwemRxdGdMVW9lSmVjbE9vYVAyMzQ0UmQ5U1p3?oc=5",
-      "publishedAt": "2026-12-18T00:00:32+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
     },
     {
       "title": "보건복지부-대한의사협회, 의료현안협의체 제6차 회의 개최",
@@ -412,6 +348,14 @@
       "contentType": "언론기사"
     },
     {
+      "title": "간호사 노고 함께 격려한다…세종충남대병원, 두 번째 PNA 시상",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52RXlHNzJsSDFod2JuSVZsTFZYaUV3NWNyOGtxblkzNmVTX2ZWZGk5QXAxQkZMRFVYQjVGQUptQnVBOUU2R2RKTFRTU1JFZXA1NmF3cDRKVFhxNmFTNlpuWlhla2w4Y3pFa0FyUV9R?oc=5",
+      "publishedAt": "2026-12-17T09:26:29+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
       "title": "건강조사로 필요한 지원 찾았다…보건소 6곳 우수사례 선정",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKY0xHaGd0RnctcTVrdUd1M0E1V0Rta3psVXJuWXFpeGRwZERqekhhTDVzQmR3X2NlLUVzX29uVDBsSDhpS0NrQ2VvMkRWLU9CMVBiYmVxWU1iQVotampCdWsxUm8ybXB4V2dWd0VB?oc=5",
@@ -481,6 +425,62 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBldjhQR2ptR1pwMXUzamM4ZDVBbWZnbGVOQi1TNjJtSnQ5RnJ0Rk5jbjg4Q2E0MzhvRWNQS2NFLVZGZWlVd3JfQzloMlR5c0dMU0djTkFjOGFOSEdsaWJBRVI5dlNLUENXMVY3SQ?oc=5",
       "publishedAt": "2026-12-17T03:03:32+00:00",
       "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "\"10년차 간호사도 이직하면 초짜\"…'경력 기준' 개선 목소리 확산",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiMExmeUQ1Q2FUbHdSU2VlMDBucjRGclVrdHpxdFhodWtNR2Q0RmVSalVtakktZXR4LTRzSGF2RWpiUUFJS1hkTDdmSnNJSmlLSWs4NHRfMmlzUQ?oc=5",
+      "publishedAt": "2026-12-17T02:49:01+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "\"간호, 환자 생명 지키는 핵심 분야\"…한국 간호교육 역사와 미래 잇다",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92UjdLV19OXzA4WjVHTklIRk94UkRIWjZGUnZiX0tHYmkxX2NBRWFaU1lHTGhuLW5IT1NmZ2NkM2FHWHYxY2NfY1hWTlM0Wng1RlBLcGxaek9jTGZISklBUnNETWZDUlFXSE43R3pn?oc=5",
+      "publishedAt": "2026-12-17T02:15:51+00:00",
+      "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "수도권 35개 대학 정시 최저 입결 3곳 중 2곳은 인문…AI·반도체도 예외 아냐",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUaDVoQjhENTRLR3MzUVBRNGh1UWtJc2h0N25GNHM1b0ItMnRMZHBCWTlpY0s5Q054SERDa1o3WW1mY05yeFNaUGpncjVsZld4dzhJRVB0WVZLM0Fk?oc=5",
+      "publishedAt": "2026-12-17T02:15:00+00:00",
+      "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "복지부 '의사과학자' 양성 7년여 만에 103명 박사학위",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RU1dlVllEYzNGSVlnXzZhY29ycHJHaWNkQUluamJ2UFlBektUcnVaMDY3elJrRmh6QnVpb1dNQ01kb0ZNcGZoTkhqR1FXbEpoNGl0dG9GaXlxUFkzdElobmRlcUtCd1BvQjRJLVRR?oc=5",
+      "publishedAt": "2026-12-17T02:03:37+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "간호 임상실습 책임, 대학·병원 넘어 국가가 함께 져야",
+      "source": "후생신보",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ScWFOTkhjUEJPZEhpeEg4cFNHOUlleGszLVcwbkl4Mmo1RU9RZERGMWQtcDZaSThiQkVFQXF0QTZkWHpu?oc=5",
+      "publishedAt": "2026-12-17T01:26:00+00:00",
+      "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "숙련 간호사 떠나는 신경계 중환자실…“밤 당직이 무섭다”",
+      "source": "https://www.medicalworldnews.co.kr/",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GbTh3RW5GTnZHZjBtSjZ4amhSTlR3aUFfOWRYbEZkRl9MTGR3NVFSTzY1WkZMbi1WN0ZPUWRpYmZHaGVXXzRvN3hya1ZBdDJoaVNUMmZUQ19CTFRyTUhZTWR0TU5iRWQybFBKRWNsM0I?oc=5",
+      "publishedAt": "2026-12-17T01:23:26+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "공공 의료 서비스의 변화",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWU96R2hxemRYaWNpMWRqU2RSQ1k5eHdJeENiS2dLS2dhT2M2cjlkQWV0NGpJLXJOM3gyWVlJcHU5QlB3aC01V1ZiWm1PMWs5YlphbnMxTm5NeXRrUXUzaE5kWTVLM2NzRDZZNlpQdS0wUWRQclJncGxoVm01dWI4WS1jTERXUQ?oc=5",
+      "publishedAt": "2026-12-17T01:12:18+00:00",
+      "category": "보건의료정책",
       "contentType": "언론기사"
     }
   ]
