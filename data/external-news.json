@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:11:58.369407+00:00",
+  "updatedAt": "2026-12-20T17:19:33.775312+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
@@ -25,14 +25,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0QXhHRjVzSDhyM3R0OE5xc0RtaTEwYW42eW53SDMteks5OV9GNVZSQ2oyanZyUnFXWE9HY1RHN01kV19CSzcxcTI5Z0VzNzJ0MWFhRl9fUXpQS29EYkt6TjFaaUNSTzFqNkY0bXln?oc=5",
       "publishedAt": "2026-12-20T06:36:14+00:00",
       "category": "정부·국회",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "간호사 국시, '60점'고정 합격선 없애는 이유는?",
-      "source": "청년의사",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rNFBIeV9jSmNFbnlyYzVaUjVaQ05nQkxoVjhOdE5DeGtRT0hNVzAwS3JRYmVhaTNQRVlUejUxVlNWS1hSTTRwVFhPTkhuVS1hYW1MckVrNGdsVDMtc2dza1I2Q2VnYVBxUk41b0pUeXfSAXRBVV95cUxPX1VNRTJia211YXdwclAxUDZYSndaSnFUbzFEX3JZRER5eTVsMkdvNVV1enhBTU9CY2dZa1JVUDNfMVNlaDlfd2puUXEtN0dlS2ZnSmtjSnhVTXRlMzlKZmRNanAwdHUtS3hwTjNvNnlheVZTcQ?oc=5",
-      "publishedAt": "2026-12-20T06:09:21+00:00",
-      "category": "보건복지부",
       "contentType": "공식자료"
     },
     {
@@ -98,6 +90,14 @@
       "publishedAt": "2026-12-19T10:30:35+00:00",
       "category": "간호정책",
       "contentType": "언론기사"
+    },
+    {
+      "title": "간호사 국시, '60점'고정 합격선 없애는 이유는?",
+      "source": "청년의사",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rNFBIeV9jSmNFbnlyYzVaUjVaQ05nQkxoVjhOdE5DeGtRT0hNVzAwS3JRYmVhaTNQRVlUejUxVlNWS1hSTTRwVFhPTkhuVS1hYW1MckVrNGdsVDMtc2dza1I2Q2VnYVBxUk41b0pUeXfSAXRBVV95cUxPX1VNRTJia211YXdwclAxUDZYSndaSnFUbzFEX3JZRER5eTVsMkdvNVV1enhBTU9CY2dZa1JVUDNfMVNlaDlfd2puUXEtN0dlS2ZnSmtjSnhVTXRlMzlKZmRNanAwdHUtS3hwTjNvNnlheVZTcQ?oc=5",
+      "publishedAt": "2026-12-19T08:00:00+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
     },
     {
       "title": "다제내성결핵 단기요법 성공률, 장기요법보다 2.5%p 높아",
@@ -212,6 +212,14 @@
       "contentType": "공식자료"
     },
     {
+      "title": "세종충남대병원 61병동, 임종간호 개선 사례로 한국의료질향상학회 우수상 수상",
+      "source": "안티에이징뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZZFdraHE1UGlfeTJJS0NQTFI2Q194M3lBcUYxcm5iMUtpeHpQeDlBXzF6cDRiZ1VWdl9EMVVZUjJSM1AtOHdPUi1idmpIQ3p3eW42TUJ0N0Y?oc=5",
+      "publishedAt": "2026-12-18T11:18:41+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
       "title": "상급종합병원장 만나 필수의료 협력 논의",
       "source": "서울Pn",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNFBMRW9SaVVndU1HdWw4ekxXeWh5TExQejdIVGZfRWhsYldrNHRGNEdaT0FkM1hxa2NWRVFpY2pIdXNaVWx5T1ZKMWhKVlFoU1JRYXRaX2E3eFNUcXRQZE5WeUdDUkFJcjhub1pFXzIzVDJpaG1NNFJTQk9pRXhxajRPMjk?oc=5",
@@ -268,9 +276,9 @@
       "contentType": "언론기사"
     },
     {
-      "title": "원광대병원 `제6회 간호사의 날` 개최",
-      "source": "브레이크뉴스 전북",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQ3BSYUYxcXA2aERfdmg3bUxpcEZXTVN4eVhJOXc1Nnh3WkZLR1pmSWg0cEhvX0N6OU5Gci0tQUFqYlNFSF9XRnhkLUtKYUR2ZjNnLWI2UnBEOXFlcGhjdHJHZVJPaEJJdU9F?oc=5",
+      "title": "원광대병원 '제6회 간호사의 날' 개최",
+      "source": "브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hVXl3R2tEVVVldGJOcTV1VTczVzh5eFplRWMyMjRmZVRwVm5vMlJCYlhSaENPNWpoN1YxUmhCRmtRQQ?oc=5",
       "publishedAt": "2026-12-18T07:24:00+00:00",
       "category": "간호정책",
       "contentType": "언론기사"
@@ -304,8 +312,8 @@
       "source": "후생신보",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGFWcWo3QU5mRmIxYVFyOUxTUGlmNHk4bnJOdTJLZk84NVZ6SDNaX1U3YzliRjI2N01odmcwMFVncGJLaTA4WHU5bWVnWmpsclB3UlRYc2RPcG9ZLUZCcG45elZmU2xwU0NRUFhxeGZHaDBlWWhKM3ZZSXQ1OWZOZmFxTjVCQkJZWUVuNG92ZHZMVGdCT1lfTEFtM016T0tOVXM5cTA2M0dfbDFRTXRnSnJ5N1k2ZjhtSmtTOW9VdkVhVFNP?oc=5",
       "publishedAt": "2026-12-18T04:06:00+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
+      "category": "보건복지부",
+      "contentType": "공식자료"
     },
     {
       "title": "인증원, 의료기관 내 환자 자살사고 주의경보 발령",
@@ -313,14 +321,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxWVVnSV80WGlLNzdjUTNWOExLWHdPU1R1WlBKcHRwVkFtREUyYktFYUh1M01WQUJFajVQUWdfSXU0TmVrcENrc20xY0xsLTRUczBwaEtlNHNlQWNlRDlFRGQzOG1wRmstQXc?oc=5",
       "publishedAt": "2026-12-18T04:02:55+00:00",
       "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "간호사국시, 고정 합격선 폐지…‘심의委 결정’ 추진",
-      "source": "데일리메디",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQTlkMWMwc2lTWnM3ako5UmVCM1JCaUNnWkpZUloyUFVTcTZjRlBKR0FIUnFnRmZvVkVVRWpVVGFRaDVKMmpEcFNCWHFtdWExdEdTelJ2UDNMMTVud3J6VzZYRUhjbDJ2?oc=5",
-      "publishedAt": "2026-12-18T03:41:59+00:00",
-      "category": "간호정책",
       "contentType": "언론기사"
     },
     {
@@ -337,6 +337,14 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWXd6dHM0THpITjRFMVlzRDVHU1BHWm1nUzVReEprU0U2akxOckpYQmprLVViNVNvbzNKd0xtQmtCNElJNUxxLXFacHQ2NkFEdzI4S0Vza3NRT3B2YlR0VnlMeFYwcU5iSWRKaw?oc=5",
       "publishedAt": "2026-12-18T02:36:32+00:00",
       "category": "간호교육",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "부산보훈병원, 공공보건의료계획 평가 6년 연속 최우수기관 선정",
+      "source": "메드월드뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iMHEyM0tyc3FELUtzMG8yd3U1UUJvWXJjN1ZwYjR5ME53RGNpTXFBcE95UmRJWlB6d3EtQlQteXEteGpQNVRHbXdURkJMbzJqakxOZjFTQWlOQ0FvbEpRZE9qOEphR1E?oc=5",
+      "publishedAt": "2026-12-18T02:34:44+00:00",
+      "category": "부산·지역보건",
       "contentType": "언론기사"
     },
     {
@@ -468,20 +476,12 @@
       "contentType": "언론기사"
     },
     {
-      "title": "간호사 국시 2029년 CBT 전환…고정 합격선 폐지",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaWkycDU5WWNMbmVuTG9ORGlvOC14OFJrT1ZBaVhEaHZDb09icmpaZHZ6M1c3VTBtcF9HMDgwUHhiMjVVcmloSmJYaXdPbzBlSWZYYzQ1YUlPVkFzb3psVnZpZlVZc0hCWHRRUQ?oc=5",
-      "publishedAt": "2026-12-17T10:40:00+00:00",
+      "title": "복지부, 내년 장애인 통합돌봄 지침에 장애 유형별 표준안 반영 추진",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4OWZVQ1hIOXR0YlMtdkxzS2xtTlpDdTl5dDNqNHpURUFBbWFvVzdlY1FKbk9ibU50WGEyVFBkNXVBcTNWMG5zZ3hnNzdIYzNROUg5S0x1cnhON28zcVFGdU1YSlE?oc=5",
+      "publishedAt": "2026-12-17T15:59:00+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
-    },
-    {
-      "title": "집중 관찰 환자 자동 선별…좋은강안병원, 간호사 대응 지원",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJeW5FSkMtQU1oZ2VXRkJUdy1PeVNVa2F5c0tYMWNzSjlQaXJKcWRQVlo2OUhwbnJFekZCOWt2LVVJaXdkcjFRc2w4eXR3SG4wdDJlTDVGTjN5NHRORC1fenlpbFowU2NVR1c1N2pn?oc=5",
-      "publishedAt": "2026-12-17T09:45:21+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
     }
   ]
 }
