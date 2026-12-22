@@ -1,14 +1,38 @@
 {
-  "updatedAt": "2026-12-22T13:58:29.007460+00:00",
+  "updatedAt": "2026-12-22T23:04:03.022365+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
+    {
+      "title": "한반도의과학지식센터·통일보건의료학회, ‘2026년 북한 보건의료 10대 뉴스’ 발표",
+      "source": "SPN 서울평양뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBINlMxYVhKM2VhN0hja3JKVTB3aGxFVTJZcm80QWRQbENRVkxaSXFiSDAxYTFqa1J1bmMtMWx3Z1RwMVY2Nnd1WGt1M2hhc1pOaEtuVGNCUXpqMnk0RWhCYm1Scmk1OXJfSXFF?oc=5",
+      "publishedAt": "2026-12-22T21:00:00+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "정부, 보건의료 대표유망기술 30개 확정…2027년 R&D 예산 2조5290억원",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DbUVHTmlUYlQtbk5nMnNVOXRiamtKSU1KdF9QNUF0VUhKcGlaQ0ZMTEw2ZHBxSDRNZDU5Y0k3MFpWWDNMc3pxTTdoZUtUTFdKQ1FzdFBDZ3Iza3FJQWdvNzRKT0I?oc=5",
+      "publishedAt": "2026-12-22T19:06:00+00:00",
+      "category": "질병관리청",
+      "contentType": "공식자료"
+    },
     {
       "title": "복지부, 산후조리원 기본·부가서비스 항목별 요금 공개 강화 추진",
       "source": "메디포뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BZzF5Y3V4R3UyUUE3a0V1MHd3YnRlNDhZY2oxYlVyWWlRY0JUeUNoUENLaXFoc2xqTG5SaXFpVExtWGtzMmRWX1NtdDd3QVdlSk1fTnZjUU9jdkhLRWxRaWxiMFE?oc=5",
       "publishedAt": "2026-12-22T12:07:38+00:00",
       "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "정부, 보건의료 대표유망기술 30개 선정...R&D 전주기 지원",
+      "source": "의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmTkYzMjI0cjNJWjBPc1Z3RERjRTBLaVFfOXZ4UkNGWXdYandVWEtoMXFHMVYxbmdJNzRYRDU5Zkd4ajY3a0pzVWg4M1BFRGwzZjJYTmhRR1RCSDRLejdKUjc3QUpYaWlWYlE?oc=5",
+      "publishedAt": "2026-12-22T11:00:00+00:00",
+      "category": "질병관리청",
       "contentType": "공식자료"
     },
     {
@@ -68,19 +92,19 @@
       "contentType": "공식자료"
     },
     {
-      "title": "안성시, 안성시민이 뽑은 2026년 10대 뉴스…‘교통 인프라 개선’ 1위",
-      "source": "내외뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FTUw0RXBFMzV0ZU9zdlZJTUpjOG9BZDU2cG1iT19Zb3ZKcXZsY1U4YzlrV0pqUDVGbjZSV2otMWhLaFFkelJuV21YLWQyWXhtUFRHY2RvTG9EYWUzODR1Tl9jckN0LUpTVEdqdjhn0gFwQVVfeXFMT2lKa0g5NW14ZGVqcjlQQjRvcl9kaFQ1OGdPZEs5ZmFXQXNmYXFtZFIwT1hBc29jYXRwck91b3JWRU82LW5wbFg4RkpIODlOb2ZobXctWDY5SEJybWtLejlCbnprWWo0Qm9FejNhN0x0Ng?oc=5",
-      "publishedAt": "2026-12-22T08:07:11+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "전북대병원 정민희 간호부장, 발전기금 1천만 원 기탁",
       "source": "투데이안",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bUpNRER5WEx1N0ZaTGNrRkFva3FUbndvdW52N19PbDZ2NFhwczFEbjhWZzNOXzZxLXg1T1drLUlnd2pMaExEdE5XdWY3RWp0bVpKUWFFUl9UaVlQUnJaRUlsRV9aZl9y?oc=5",
       "publishedAt": "2026-12-22T07:53:46+00:00",
       "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "무리수였던 농특위·삶의질위 통합, 결국 독립 운영키로",
+      "source": "농촌여성신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NGhNbFZaVzNiNDhFOElSdDBmSFpzaXRhSUhVMnIyUUVENTVMeS1zWkt5Vm5wdVFVY2RrUUk2bVJ6a2hTQmFST0JieXpMVWpERFlGcDJkN0tTNlp3TW9RQk0wak1fZ9IBakFVX3lxTFB3Nk1zcmxYRUdYRTQzU3N6VzQweXdQYXRrM01XRE1ESlhSUEk1VmZOUUJFazdYX0J0clhBUlB5c3VfOGZSMDJGZ2lOcUFkU1hrVnJ0TWV5VVRnRHQ0NlBhRWhDTUw2bzB2OGc?oc=5",
+      "publishedAt": "2026-12-22T07:44:35+00:00",
+      "category": "보건의료정책",
       "contentType": "언론기사"
     },
     {
@@ -124,36 +148,12 @@
       "contentType": "공식자료"
     },
     {
-      "title": "대전성모병원, 장애인복지사업 유공 복지부장관 표창 받아 : 대학병원",
-      "source": "의약일보",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZX0VCcjNwblg3RklDTTNQUy1SdTFWaDVTTFp3RFVEQXZRY1pZcFZNaUpneHFDY1RxcUdfOTZzbWlWejNJU0ZaMVdRZjFtRWItdWh3bg?oc=5",
-      "publishedAt": "2026-12-22T07:03:40+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "빙판길 낙상 주의보… 50대 이상 발목 골절, 수술 vs 깁스 판단 기준은 : 라이프",
-      "source": "의약일보",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNHM1OWl0YzlRRlZNSHk1R1lXbFZCSjJPRlZnWEJicThXUzRZaWNweFAzdUt5ZFVSSjRxTnpMTVM4TmJzMkZMdmdqMkV3VURvRDVDZQ?oc=5",
-      "publishedAt": "2026-12-22T06:42:23+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
       "title": "울산시, 시민 참여형 통합돌봄 강화…2027년 지역계획 수립 추진",
       "source": "뉴스21 통신",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdDZGTkhDa1psRVBGYV9BRFhtMjZiYlpSMkNST1FlSEg3MGF4bWFYZVdxck9qZGdJdEloXzhxa2pOTi1GYnQybGlmVGJNM3ktY0d2TFV3?oc=5",
       "publishedAt": "2026-12-22T06:37:12+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
-    },
-    {
-      "title": "박명수, 두바이 런 10km 완주 도전기…'무한도전 Run' 24일 공개 : 라이프",
-      "source": "의약일보",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LMmowT2hUcG95LUItTXhBODN1ZTN2eXREWEFQTER5QlpwNy1LUjVvUEN4OXlZdkVEZElrMjRuX3FENXM5eHd6WU5BVFRsT0F1WHVuaw?oc=5",
-      "publishedAt": "2026-12-22T06:34:59+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
     },
     {
       "title": "서울 서남병원, 간호간병통합서비스 평가 전국 상위 3%…최고 S등급 획득",
@@ -164,12 +164,28 @@
       "contentType": "언론기사"
     },
     {
+      "title": "산후조리원마다 다른 추가 비용…예약 전 비교 쉬워진다",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrZ2tqNHNlSlJmaWFyS0pQTWNpcTFqdVk3VVFlY1RtRFVCcFVLSV95Z2ZBODhjY0s5LTIyWDVfbk9Xdl9RZ2YzV3RGbHNZSTNYNkdDLUU0Tkx6RGFnTGpJUVdMbTZlQjFIUHpoNmxR?oc=5",
+      "publishedAt": "2026-12-22T06:09:50+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
       "title": "의료 중재가 승인한 충격적 의료비, 그 경제적 파급력은 : 경영",
       "source": "의약일보",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IVkVZU1M0QnpNcTZKRmdMRzNfZkQtVklnZ0RmTEdJLUVvdTYxX3I3RzhoM245NFNzLWdVYlBoaERkWV9qSVVXbk5BRlBKNFBIVXV0cQ?oc=5",
       "publishedAt": "2026-12-22T05:30:31+00:00",
       "category": "보건의료정책",
       "contentType": "언론기사"
+    },
+    {
+      "title": "'흡연의 끝은 폐암'…담뱃갑 경고그림에 신장암 추가",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MbWMtY0hBamFwN3VlUnh2blQ3WHdsUUJONWVFXzhEQlZ1ZG9KTnVIaGw4YjZVYmpLSzQtVC1KQ3daRzZsTE1wWTVoNU1UWnZoS0UwTUpwckQ2Z2Z5M2RRd2xRVVFsWmROam50Y0d3?oc=5",
+      "publishedAt": "2026-12-22T05:02:41+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
     },
     {
       "title": "동양대 간호학과, 간호사 국가고시 앞둔 4학년 학생 격려",
@@ -220,14 +236,6 @@
       "contentType": "공식자료"
     },
     {
-      "title": "캘리포니아 간호사 2만5천 명, AI 도입 반대하며 대규모 파업",
-      "source": "파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YdDhsRGdoeFVRbldobW1zUmhWaUl1eENLYU9ERW1ING9objEyOHJyOWlyZnV4X2NJUloyb3p0UWhLTHNQVlRua2tTbC13eWxmSHQ3MkNadDJfNHAwUV9SSUlXclFmSmVqVmltSg?oc=5",
-      "publishedAt": "2026-12-22T04:17:29+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
       "title": "국내 허가 치료제 없는 진드기병…2031년 임상 1상 목표",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wbWhLdUVnMVRQbHhqUXRucXBCX2NNcWtrcENfb3RVTFhZT3phZWM2YzhrelVzY1BSU2FzTUFWaTBYT1hOZDNONU9LQWNvMmtSWlVJWm9rZXlkOEtoWkVQVGwzOGFOcUp0Uk51U3hR?oc=5",
@@ -236,9 +244,17 @@
       "contentType": "공식자료"
     },
     {
+      "title": "서남병원, 간호·간병통합서비스 평가 전국 상위 3%",
+      "source": "청년의사",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94aF9iNGhWM3lWbEVKS0JVcUpKWXgxb3JRaVdKZXVnaFBpVkY0aVViM2FsV1pfSC1WaUpIZ0x2MlJ5b01ORDY3NHhOdnJWZzVCVWhyZWtza0xPWVJHVXFTYUxrZl8xdXVCdVBZU0hwUjE?oc=5",
+      "publishedAt": "2026-12-22T02:56:49+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
       "title": "2026년 간호계 10대 뉴스와 의료계 10대 뉴스",
       "source": "경기메디뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByUUVILXVGanFabGhKMGpDUElGQzM1bWJyUzdUSWg1Qks1YWpVSkFvQjVEZ1B0cmtLQ0U5S0NxaU94cWRzNVFGdFJ6QVhhY2E3a215MGdjVlUxMjlrdzBJTzNvTEI0MzFZU1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkbmFuaDBMa3l4V1NlVTh0Zl9YcDlheTRiWUdJcWc3bGl5SDdCRzhVZkQxaUg1cU5hOS1rZGlXX0VQbFRoTkNwVS1LU1lUd3RiNlFjdnhmUGhaQ3U2eGhzOVVUR2dDNVk4QkxB?oc=5",
       "publishedAt": "2026-12-22T02:55:57+00:00",
       "category": "간호정책",
       "contentType": "언론기사"
@@ -308,22 +324,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "일반식품을 '영양제'로…식품 부당광고·불법유통 334건 적발",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNcERZUGNHWUpwX3hpaVRWOUdLdzRDdXp5aW9pWGZuTFJoOUR4dllkaWx1QzNPR0o5anYtOGtMWFB4Nm1MbFBQSnJkLU92V1A4MXRmZ1AyZlVsVi1pOUV1UTVxeVRSWUxIczc1QTRR?oc=5",
-      "publishedAt": "2026-12-22T00:32:06+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "연세대 보건의료정책과정 20년…누적 수료생 233명",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtRXV6Rjl0M3VJNi1wWHVJM1pLLVFEQkpRR1F6aXJKN3hudl9RS3VrTnpPU2pFTEdfcTRCaVFxZ25WWVplSjFCMG9GWlY0bFJOQzVsejA4dTRyMTNVcXlYdnl4Q1hZT011cXpMajN3?oc=5",
-      "publishedAt": "2026-12-22T00:30:10+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "울산시, 내년 통합돌봄 계획 심의…\"시민이 정책 발굴·설계\"",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HNWlqcm9scXphRmF0M0ZUTERXZGhSWXcxV2gyaXhCNnNXT3FjcVo4Y3FjemZSTERYM3UxdkNzcTZURXBUQVFPa0lNeEVxMHBIWTJEU1BMMzl0a2NiSkw3eNIBYEFVX3lxTE5HNWlqcm9scXphRmF0M0ZUTERXZGhSWXcxV2gyaXhCNnNXT3FjcVo4Y3FjemZSTERYM3UxdkNzcTZURXBUQVFPa0lNeEVxMHBIWTJEU1BMMzl0a2NiSkw3eA?oc=5",
@@ -342,7 +342,7 @@
     {
       "title": "의료기사 병원 밖 업무 허용…'소속 의사 처방' 놓고 국회서 이견",
       "source": "청년의사",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uLVpsYUR2bGNETTBiRHNrR3F3dFYyQjMzdVJtYUpkOE1SOG5QeVJPQUNnbWpyWC1CeHA0Y0tfYkNPVjNxNVdPekNBcXJHdkRoNVJQWmFuQ3A4Zk1DMHpJRk5CZ25jU2FyVmx2b3lCU23SAXRBVV95cUxNeHhDRmFWem5CRTdEQUJFbjVGcjB1REpyWm45c0xzTDN2UkRGQlgzV2pzQ1NLcG9UaWU4LWd0QnBKY1NWMl9qRlE2ZUVHV1R5OEtkYXE4dHhWS29McEhkSzNZQzZCNDU0aU53YjNkTmRvRlNqaA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uLVpsYUR2bGNETTBiRHNrR3F3dFYyQjMzdVJtYUpkOE1SOG5QeVJPQUNnbWpyWC1CeHA0Y0tfYkNPVjNxNVdPekNBcXJHdkRoNVJQWmFuQ3A4Zk1DMHpJRk5CZ25jU2FyVmx2b3lCU20?oc=5",
       "publishedAt": "2026-12-21T21:31:38+00:00",
       "category": "정부·국회",
       "contentType": "공식자료"
