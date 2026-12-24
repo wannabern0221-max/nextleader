@@ -1,8 +1,40 @@
 {
-  "updatedAt": "2026-12-24T13:50:25.561619+00:00",
+  "updatedAt": "2026-12-24T22:51:59.637817+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
+    {
+      "title": "AI 도입에 美 간호사 2만 5000명 규모 파업…환자 안전·책임 소재 쟁점",
+      "source": "헬로티",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VcGZkWE04TzVnMTRoY200M0dPTFBaQ2VYTUZ2ZE5VcVkxM3hfQ0EwcVpZZDZSYk8tY3V2VUE3cXdqTE5JVFlUSlV3UTgyWTRQUVNMZ0p2RDJNVVlLbmkw?oc=5",
+      "publishedAt": "2026-12-24T22:00:01+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "국립암센터, 간호사·의료사회복지사 15명 포상",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YeGczLV90RXpDcnB1ODdHVGlLRzRpWlNPVzAtdHdhbGQtVFlHY1cyNFJFY0l4YTA2dUM2WGFPQ0RUUUNWTld0eEtvTzdTdlpkN1MyY3pYRlBIcWpVUFExR1JtUzg?oc=5",
+      "publishedAt": "2026-12-24T16:16:26+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "국립보건연구원 지원 고혈압·지방간질환 연구, 국가 우수성과 100선 선정",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mWkotUWNoMko1ODF3VmNCbFZoWWlXU3E4TnFqNHVnelJvVWhNSjdWd1BMbFNnbm4teTA3MmFaMzlnbjRyWHVSNkkwN0lMZFFLeWQxUVBsVXFGcEtob3BSektKMzk?oc=5",
+      "publishedAt": "2026-12-24T16:13:50+00:00",
+      "category": "질병관리청",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "카이저 간호사 파업 끝났지만...'복귀 거부' 놓고 노사 갈등",
+      "source": "라디오코리아",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnaE5IU0hoYk9MaGZpTVljQTVEZWx6anduc2JXTXQtTTdoQkJ3TWxyM0tKUjZKc3ZJWVQ5NlloTGlsNkE0NmFrZDBBQlBpMEZ3LXNWdURvLUh2Z2VPZVFDRUljdmU?oc=5",
+      "publishedAt": "2026-12-24T14:19:57+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
     {
       "title": "“중부권 중증암 최종치료 거점 마련해야”",
       "source": "병원신문",
@@ -25,14 +57,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uYWpIX0tnMnh6S0VIRkdmeFVRc2VaN3EtS3VRWkJncGYxelZGS0sxcEpJRzFfaldHM3NRWGFIWlJCQTA3dVZHWnp1X2ZmSEVP?oc=5",
       "publishedAt": "2026-12-24T10:12:43+00:00",
       "category": "간호정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "청년 3명 중 2명…“미래 의료·건강보험 신뢰 못 해”",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yYmJmN3JPMkhMTVh2UVVmZ1ZmS0tQdHY1VXU4WllCeEJaRHNJVVVXZ3M4ejVjYXB5Z1pETkpCRmpJTVRfU1dvSlZyWlNDZw?oc=5",
-      "publishedAt": "2026-12-24T08:09:50+00:00",
-      "category": "보건의료정책",
       "contentType": "언론기사"
     },
     {
@@ -372,14 +396,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "[여성계 게시판] 전국 16곳에 ‘성평등센터’ 출범 외",
-      "source": "여성신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oYWM3dWtnb25ucDJFc1NhdGlsYUxfNFJJd2ZRS1ZoY1JyZEVWN3lmZWhLZmF3YmdVNDVBZndxWkljd2RUZUhPVWYxTE9RQkhvWWlZaW01dFh1QUxnRFNDQmNaellTVHpoTHZ1dFotONIBc0FVX3lxTFBEOTZ5Rkk3cTJGOHF1UmhBTHJKVmg1V1B6NHVzVjRUTnNHdXd2V0pVb1JNc0ZYVTlkZkozRnp6bk1PbFRhUlJpUEo2bld6S2U1YzI3WE9nTXMzd3FvTFRVQk1Bd3ZaQTVOeXhqM2FEeC1nb2c?oc=5",
-      "publishedAt": "2026-12-23T21:00:00+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
       "title": "대구가톨릭대의료원 노동자들, 신홍식 의료원장 신부 퇴진 촉구",
       "source": "가톨릭뉴스 지금여기",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfUnR1Tm95TDNMTzFoRUNvOW1LdVlNcEUwR0VrcGVrTm5XM242N0VDRmJock9wYlB0ekJIaXZUWnhhOGZ6R1BoR3p5MDdlNzNNd3JWd01JeHhKMld4OTRIRVBCM1NCYW43TlBUWnJxVGpGZw?oc=5",
@@ -400,22 +416,6 @@
       "source": "메디포뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14VHRZdklQX1VvdmYxdk1XY2ZyMmtsandLVXlUZW5KdWQta3A4cDBjTXVSaEQzTWJvNVFlUHhyS1JiYXZGOUtxaHlnMWZkeUUzbFM1S3RjYTdqb094VTV1U3lJZDQ?oc=5",
       "publishedAt": "2026-12-23T19:04:30+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "보라매병원, 요도협착재건센터 개설 外",
-      "source": "의약뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuRC1IUG1SdGN2ZlJuTklFTFNzNVVoY0pNSGxQX3Y0Q0FfRUpHYk1heFh4R0FDc0ZtSERvbm1DRzc0eU5RVWR3ZmJkc1dfeVF0eVdHVnZwZkJaUGU3a1Z6cF9NeHRlQzQ?oc=5",
-      "publishedAt": "2026-12-23T17:41:20+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "의협 “약속 깬 비대면진료 하위법령 원점 재검토”…정책 협력 중단 경고",
-      "source": "https://www.medicalworldnews.co.kr/",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OQlBkUnFUbHptTldadVNfX0RkS1hRX3p0d0JlSWRHeW1YVnJvNTlQeVpvRHY0Tllsc2JoTkN2NldkR1NZUWlRYTQwMmxqM3hHc0xKdmswMElSYk9TN09zVEdUZnFxaXZTT3o2ZXpkMzY?oc=5",
-      "publishedAt": "2026-12-23T16:30:07+00:00",
       "category": "환자안전",
       "contentType": "언론기사"
     },
@@ -476,7 +476,7 @@
       "contentType": "언론기사"
     },
     {
-      "title": "건강보험 일산병원, 간호·간병통합서비스 성과평가 ‘S등급’...8년 연속 최고등급",
+      "title": "건강보험 일산병원, 간호·간병통합서비스 성과평가서 8년 연속 최고등급",
       "source": "데일리메디팜",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VT01mYTFJR3B1VlB3ajd6RExUci1RVDFYaWVYeng4Zk5BaVpsSUQzbGtIaGVRV0t1LTRrNGdHbG8xQk1NSVVPeVF4YU11VXdYLVphV0F5TWxEelVGWm5QQWZ6YVAxX1hZWFdibURn?oc=5",
       "publishedAt": "2026-12-23T08:05:19+00:00",
