@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T13:43:47.446386+00:00",
+  "updatedAt": "2026-12-25T22:52:44.918358+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
+    {
+      "title": "09화 처음 품은 뜨거운 꿈",
+      "source": "브런치",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lVU5hUkdNLVM1cmpvbXpiampTR3BQaFNxSlFRWUtjMENoa2xIeXhyM0dTTUdPRUdJb3luTFQweHlFUURqREE?oc=5",
+      "publishedAt": "2026-12-25T16:21:29+00:00",
+      "category": "간호정책",
+      "contentType": "언론기사"
+    },
     {
       "title": "응급 의료 인력 양성에는 여전히 많은 격차가 있다 | 인테리어와 사회",
       "source": "Vietnam.vn",
@@ -18,6 +26,14 @@
       "publishedAt": "2026-12-25T08:07:48+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
+    },
+    {
+      "title": "전국 723곳 중 3위…일산병원, 간호·간병 평가 8년 연속 '최우수'",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZExKWmdIdGpEMktaQUdqaXpPSTNPVzBUSHE2WHBSS0cwa3dQZzNsY1djNTRHSTZzc2ppVHJqOW9Qdk9SSmRxM0RFZEZncTNlZVUxQmQzOUl4UjJKTlF3NXIwOHVTaDk2a2fSAW9BVV95cUxQZnlvbkVmS082Y0I0NU9md2M4Y1RyYnVoMEswSVc4aS1nUXFtbDU3Wm5TR0tpbzRsMlFaWVVDa0VDSzZCYUFTcjFQclVqMll3bFEyTmV6QVozTU15TWZES0RLaGUtY1RSWFZGMjFPaXc?oc=5",
+      "publishedAt": "2026-12-25T07:12:43+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
     },
     {
       "title": "[청년발언대] 청년 정신건강 적신호…일상 속 '작은 습관'으로 돌파구 찾아야",
@@ -142,9 +158,17 @@
     {
       "title": "[간호사 기획 1] 진료지원 행위 90% 겹치는데 국가자격은 둘, 전문간호사·전담간호사 이원화 정면 비판",
       "source": "서울일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CZTBwRDh2ZFRQZEthMDBabUJaeWQ5T1RtMDR3V2hPR3VPR3VQdHVPUmxmaGhLTDg0aEk2MUdGV1RLeWZnSExmbUtjWVJVR29pNWgtMlhqTGZIcmNnTkR6V2VLZENxQ1NsMF9XbNIBb0FVX3lxTE9RdUpnLW53Y29YUE92LThRM01IWHJkVFVvVUkwM1puRVlZTVFfMGlEU1lCalBTdkpMeFAyb3Q5Sk1nQnByWHd3bFVHLU4zTFdpUDVjQmFqdTdId0RHcHdJa2dKVEExTVE3WDIzT1RSMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wekhHbmQ5VWhVYnhNRHA0Q2xRMEVDbUYybHNRQjJsV085dDVmSGltRDUyNk9lUE8xNmlUcG8wNlJlN2g0bjdKa0czbEJzMnJTdnpDN19pdWpRVnVaS0VYSWxfTFJHVHpPaXgw0gFvQVVfeXFMT1F1Smctbndjb1hQT3YtOFEzTUhYcmRUVW9VSTAzWm5FWVlNUV8waURTWUJqUFN2Skx4UDJvdDlKTWdCcHJYd3dsVUctTjNMV2lQNWNCYWp1N0h3REdwd0lrZ0pUQTFNUTdYMjNPVFIw?oc=5",
       "publishedAt": "2026-12-24T12:08:31+00:00",
       "category": "보건복지부",
+      "contentType": "공식자료"
+    },
+    {
+      "title": "환자복·침구, 세탁 이후 보관·운반·전달 과정 관리 강화 제기",
+      "source": "병원신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VQkNPUGNwaDY1cFBZT1doTVNDdFB1TGpqaHBiYmpmR29LSndQenZWVHdOWUp5RmVyN2xpYmtpOUtidFM2clNjQ1AxSG9XN2s3LWZuRDlSMDY1NDA1VEhiUUVTTkRjR3lKTWc?oc=5",
+      "publishedAt": "2026-12-24T11:34:39+00:00",
+      "category": "정부·국회",
       "contentType": "공식자료"
     },
     {
@@ -154,22 +178,6 @@
       "publishedAt": "2026-12-24T11:28:17+00:00",
       "category": "정부·국회",
       "contentType": "공식자료"
-    },
-    {
-      "title": "안산대학교 ICC센터, 참조은병원 간호부 관리자 대상 ‘간호 관리자 과정 리더십 코칭’ 진행",
-      "source": "뉴스미터",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NVGFGbm5ySTI1a1lkNGdSMks0aW5sZjNnSWpvME5zczB5cGRHZWkwMmxGUm9GSkVINUYyZmVLOU1NcGNyWl96YjNITjZIUVEx?oc=5",
-      "publishedAt": "2026-12-24T10:12:44+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "안산대학교 ICC센터, 재직 간호사 대상 ‘행복한 일터로 가꾸어가는 감성경영’ 교육 진행",
-      "source": "뉴스미터",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uYWpIX0tnMnh6S0VIRkdmeFVRc2VaN3EtS3VRWkJncGYxelZGS0sxcEpJRzFfaldHM3NRWGFIWlJCQTA3dVZHWnp1X2ZmSEVP?oc=5",
-      "publishedAt": "2026-12-24T10:12:43+00:00",
-      "category": "간호정책",
-      "contentType": "언론기사"
     },
     {
       "title": "“20년 뒤엔 나 돌볼 사람 없을 것”… 청년 21% ‘의료 보장’ 못 믿는다",
@@ -268,6 +276,14 @@
       "contentType": "언론기사"
     },
     {
+      "title": "서울김포공항 우리들병원, 간호·간병통합서비스 3년 연속 A등급",
+      "source": "www.twig24.com",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQllqVl9NYTU4TDRVMlhwTkUxVm5VaXg0akhNdnZWY3NNZF9Sb0t0T0o2aVFqcVg5VjZUd1pZQkVXM3pKeXRrdm5VX3dlbUF4US1MbzJ4eEFHNzRqUmEwcnlPTWdvZUNneFgyTnduU1JudkE?oc=5",
+      "publishedAt": "2026-12-24T05:42:20+00:00",
+      "category": "환자안전",
+      "contentType": "언론기사"
+    },
+    {
       "title": "뎅기열 해외 유입 140명 넘어…동남아·중남미 여행 주의",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoaTg0Skd3aVhqbmF6Y0RMMTlIay1KVFEyTXRxZGNFYkFjdl8tZ2plS2MxZG5KZFVIR0x1ZWk4VVpmbkRoQkpYZUZUbmxCUW02Q2tUNkU4STFsTnktQWg1ZGE2R29zVW13SHhmaHBn?oc=5",
@@ -282,6 +298,14 @@
       "publishedAt": "2026-12-24T05:16:42+00:00",
       "category": "보건의료정책",
       "contentType": "언론기사"
+    },
+    {
+      "title": "미래의료, 국민과 함께 만든다",
+      "source": "재활뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02dnItU05kUlRYRDRWQS0xT3NZeEQ4b2tsLXZ4RHdpdHZsOFFPaVNzeWIwRzVtMjMySzdhaGNzazdHOFlfMFJnamg5RkFzTVY5Mlhhb20ybDB0TEg0Zzdxeko5blF5azVrSHJj?oc=5",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "category": "보건복지부",
+      "contentType": "공식자료"
     },
     {
       "title": "국민 10명 중 7명 현재 의료 만족…20년 뒤엔 기대보다 우려",
@@ -372,14 +396,6 @@
       "contentType": "공식자료"
     },
     {
-      "title": "전국 723곳 중 3위…일산병원, 간호·간병 평가 8년 연속 'S'",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZExKWmdIdGpEMktaQUdqaXpPSTNPVzBUSHE2WHBSS0cwa3dQZzNsY1djNTRHSTZzc2ppVHJqOW9Qdk9SSmRxM0RFZEZncTNlZVUxQmQzOUl4UjJKTlF3NXIwOHVTaDk2a2fSAW9BVV95cUxQZnlvbkVmS082Y0I0NU9md2M4Y1RyYnVoMEswSVc4aS1nUXFtbDU3Wm5TR0tpbzRsMlFaWVVDa0VDSzZCYUFTcjFQclVqMll3bFEyTmV6QVozTU15TWZES0RLaGUtY1RSWFZGMjFPaXc?oc=5",
-      "publishedAt": "2026-12-24T02:21:02+00:00",
-      "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
       "title": "혁신형 제약기업 57곳으로…신규 10곳 중 7곳 재진입",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pYUw3blV2cEpUVnktajdpN2lHSGg3WjRkaU9hT3JpN3kwQV8xN2J1SlBtWjA5b1ZiaEhZUDZkSDhOaGZ6Rkx2eEhmTGdKOHVsaEh6dGJyQnhoMEVBQTlJbGExZTUwMzJCMzZmdWZR?oc=5",
@@ -465,22 +481,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cd3JCYmZmNDIxZ2I4MmxDMVVxLUZ4SUh6aFhjUThKdTFENnl3UWllY3ZaeG1vVGJlVjVNWFlpdWxXVVlLclA3YnZQVzN0MnN5RFgtNXdQaHVNOWlVUUJnOWJlZlZGRXVieldwMGFMNA?oc=5",
       "publishedAt": "2026-12-24T00:29:00+00:00",
       "category": "정부·국회",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "\"아이 치료할 안전망 없다\"…최용재 회장, 소아의료 개혁 강조",
-      "source": "보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HREJVanM1ZXMtVlctd2h0NHFoYlBzQW5sRTFqc19PSzRPQzYyRDdNSVBUUmF4QkE1RUMtQ0lWS0pKQjVwejNpVHRvdWhveGkxRWtjMTBTSXRfUlczUS16OC0wTQ?oc=5",
-      "publishedAt": "2026-12-24T00:26:36+00:00",
-      "category": "보건의료정책",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "상급종합병원 47곳 중 5곳 교체…경기북부·제주 첫 지정",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yeXdhaVRmRmhHZ1FNUXl1OFp6ZGluOU5ObC13MkpqVDZNUkVMU0gyWWVVUE5aZlY1SkZWR0NWeXpISWlZSy0yckRQb1N6Q3RscGdVLXowdG5VRkd5Y25iSWRKNXV1SW1aX3FPLXd3?oc=5",
-      "publishedAt": "2026-12-24T00:21:45+00:00",
-      "category": "보건복지부",
       "contentType": "공식자료"
     }
   ]
