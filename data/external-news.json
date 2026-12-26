@@ -1,14 +1,70 @@
 {
-  "updatedAt": "2026-12-25T22:52:44.918358+00:00",
+  "updatedAt": "2026-12-26T05:50:55.418460+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
     {
-      "title": "09화 처음 품은 뜨거운 꿈",
-      "source": "브런치",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lVU5hUkdNLVM1cmpvbXpiampTR3BQaFNxSlFRWUtjMENoa2xIeXhyM0dTTUdPRUdJb3luTFQweHlFUURqREE?oc=5",
-      "publishedAt": "2026-12-25T16:21:29+00:00",
+      "title": "[청년발언대] 취업 문턱 앞 경계선지능 청년들…고용과 복지 사이의 사각지대",
+      "source": "청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15cjhIVkJYNUZJcHdzcVhic1I2NjdLblBVMjVZOHBIVE9WaHcwc2hjLXV1Qk1nZmFIR1lrempZWE5FTjNUUVlWM0NNY1RXMV9oc284OVZTSXZhcnpoQVZmdGc0ekRGMVE?oc=5",
+      "publishedAt": "2026-12-26T04:00:00+00:00",
+      "category": "환자안전",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[청년발언대] 퇴원하는 날, 가족에게도 간호 교육이 필요하다",
+      "source": "청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hU3h2b25heGx2T3pzVGxzQW1BM2NMMXlyd3JhWW13cnlsUF9Kb0VKSHJIYWhNRVhURk1TOElXSjNOZU9xSnR0ZnRwMVB5WWtPYzZrMDRBQmpjZGtCV043bHVLclQ5bkdKaVE?oc=5",
+      "publishedAt": "2026-12-26T02:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "국민의 삶의 질을 향상시키기 위한 정책 개혁.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HYXdPQkF6VldKQ21aeGZrcGFDMGc0UlUwb3hxQTJ4S0I2enFDQ2xha1N2d3FuZDJZS29pczNNeU1HaW82ZGxpNllhOTMyaGRQTTFZV2xvT0NaNzBiRDZHdTRtWlBZRk9iV3ZlNE1xY1dBcm1lU1ZydGRENA?oc=5",
+      "publishedAt": "2026-12-26T01:29:13+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[청년발언대] 병원 상주 간병인 관리 사각지대…\"환자 안전 위한 제도 개선 필요\"",
+      "source": "청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aVJ0TmJvVjB0QmZILU1TRG9FOHBfekEyV1pYelRkaXlmSFkwcUJOV1VpaU1xSWVwQy16M0dwWVdNUFFmekw4OUJSMGMyMWpuWDdTdW9EVlFGZDBwWWNobk9VNU9vSFpxUXc?oc=5",
+      "publishedAt": "2026-12-26T01:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[이기자의 메디컬나우] 손호준, 복지부 인구실장 승진···국장 TO ‘4’",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwSHN6aTA1Ylg0RkViRFk2dzdXVnpqU3o2UW81NDRUa0plbk5oS0xUOVozdWd5S3pKajA5c0VyeDBKdU9Ic2tybEtoUXJwNmc3XzVMeEUxb1A1VmhnaElkMW5CV0RaUEp0Rl95bHlkbERIZ9IBdkFVX3lxTE4yTURPQ0ZmMzVVaHNhU2h3b2hUSVhmVXFza2xsQVhWbm14RHhVN0hCdmtwUjEzMEJqaVc3STlFY3pGRGxkeHhMS3dydjE5dkNLT3h2TFhaNUNhSmx5Z3pONVhWQzVsVTBpbWNsVldUZnNkU2M3amc?oc=5",
+      "publishedAt": "2026-12-26T00:43:07+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "늙어가는 지방, 찾아올 간호사가 없다…통합돌봄의 역설",
+      "source": "포쓰저널",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nRHVmVjNNVWhvd0Yzbm9BRUx1YlRTeXBqeVJUUzlHaGtTeTdwOUVCUWFJUnMzSVR3SnZmR28tdzlybXl3dXg0dnZoQnAwYTN1VHl2eXhwTTNtTnFQRVM5cHV0MVg?oc=5",
+      "publishedAt": "2026-12-26T00:20:26+00:00",
       "category": "간호정책",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "[청년발언대] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국 과제는 \"감축과 적응\"",
+      "source": "청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1maXN0M2RvNl9SU29RSElOWmFyYjV4X2s0ZWJ5bndYR0dCb3IyM21Bel9NZGNTUjA4NTJqTFg1b3l2T3A5Nmd2aDZLQWFGY0tCZmpraEN6QlI3RE1sWWx3TXJaTmlJRThxbmc?oc=5",
+      "publishedAt": "2026-12-26T00:00:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
+      "title": "응옥민 종합병원은 이멕스팜과 협력하여 지역사회 의료 서비스를 증진하고 있습니다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3RNdWhKVG8tNnRES25rNUplVzBFdnZYNV9GMTZxWmZTd09wRldXUjJLamRrWEZISDhVcEh2anVuRV9wYUY3ckEtMUoxdnZDcFlCQlFIQW54Xzl5SHRIbldSU2xxWlp3NGJmQzhIZUpZa3BCOU5rZk5QVFRGZW5LMVdSUzQ0VEFxZnJpbDFaMFYxY1JROU9jM0t3bnVUa29yN045YTB6NHd5NS1DenQxT25ubw?oc=5",
+      "publishedAt": "2026-12-25T10:27:39+00:00",
+      "category": "보건의료정책",
       "contentType": "언론기사"
     },
     {
@@ -276,14 +332,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "서울김포공항 우리들병원, 간호·간병통합서비스 3년 연속 A등급",
-      "source": "www.twig24.com",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQllqVl9NYTU4TDRVMlhwTkUxVm5VaXg0akhNdnZWY3NNZF9Sb0t0T0o2aVFqcVg5VjZUd1pZQkVXM3pKeXRrdm5VX3dlbUF4US1MbzJ4eEFHNzRqUmEwcnlPTWdvZUNneFgyTnduU1JudkE?oc=5",
-      "publishedAt": "2026-12-24T05:42:20+00:00",
-      "category": "환자안전",
-      "contentType": "언론기사"
-    },
-    {
       "title": "뎅기열 해외 유입 140명 넘어…동남아·중남미 여행 주의",
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoaTg0Skd3aVhqbmF6Y0RMMTlIay1KVFEyTXRxZGNFYkFjdl8tZ2plS2MxZG5KZFVIR0x1ZWk4VVpmbkRoQkpYZUZUbmxCUW02Q2tUNkU4STFsTnktQWg1ZGE2R29zVW13SHhmaHBn?oc=5",
@@ -300,14 +348,6 @@
       "contentType": "언론기사"
     },
     {
-      "title": "미래의료, 국민과 함께 만든다",
-      "source": "재활뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02dnItU05kUlRYRDRWQS0xT3NZeEQ4b2tsLXZ4RHdpdHZsOFFPaVNzeWIwRzVtMjMySzdhaGNzazdHOFlfMFJnamg5RkFzTVY5Mlhhb20ybDB0TEg0Zzdxeko5blF5azVrSHJj?oc=5",
-      "publishedAt": "2026-12-24T05:00:00+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
       "title": "국민 10명 중 7명 현재 의료 만족…20년 뒤엔 기대보다 우려",
       "source": "Chosunbiz",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTh4QlpZUWVBcjRRekxhNHMzSTExOVpfNV9JTU1XencxbmRVbTNCWm9EM20tNDlBX05HNHRfU3lRRnVDYUVXbGx0VDFxN0laZjRYZDNhaG1vWnpXOTM5N0tTYUtnNTB2S2c0Z2QtNnlzRHpRaU5jU25pY2FoTTFVaDJtSnAzcTdxN2s1ZER0ejBXc0NEM2lYcmMxVzBvbTdoelVERlpIQkpIaDDSAasBQVVfeXFMTXk4eEJaWVFlQXI0UXpMYTRzM0kxMTlaXzVfSU1NV3p3MW5kVW0zQlpvRDNtLTQ5QV9ORzR0X1N5UUZ1Q2FFV2xsdFQxcTdJWmY0WGQzYWhtb1p6VzkzOTdLU2FLZzUwdktnNGdkLTZ5c0R6UWlOY1NuaWNhaE0xVWgybUpwM3E3cTdrNWREdHowV3NDRDNpWHJjMVcwb203aHpVREZaSEJKSGgw?oc=5",
@@ -321,14 +361,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mc3Q3a2NCQjlNeUc2Rk1yT3lkdjVuOUpURzBsQS1oUEg0YkhFdlhaVnc2WVNnTVozdlltcEtqZGUzZ1ZhY2lwNFFwZ1FBNVVtU0RDaFdEX0M2TE5DSHRZd2hOQWtIeEhGNWVfSm8td2FUZw?oc=5",
       "publishedAt": "2026-12-24T04:34:14+00:00",
       "category": "간호인력",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "퇴원환자 통합돌봄 병원 경유 신청 10.8퍼센트…김정원 시의원 \"의료 연계 강화해야\"",
-      "source": "검경일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yamJ0WDhwbjl1UnhRUVVrM1V6VDhvWXk1VUUwdnZqZlJwcUpCQlJMSkMzTmwtd2VrcndLRnZDOXRkNml5bU9tbXcxbXM5d1V0NlFtV0FwaE5OVFJQYjJuSERBQ2JCZzA?oc=5",
-      "publishedAt": "2026-12-24T04:31:24+00:00",
-      "category": "부산·지역보건",
       "contentType": "언론기사"
     },
     {
@@ -449,38 +481,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OQzVJWUp3MHRRTmhOSldnZnY3bXBvUW8xWkRpWGVJaW9YY3lWeXlhdFBGeG5RaTQzWXQwZlBOVXNhZlNVRGxwNTc5MWFaUW1HQXF5SWd3ZzhfSTFvbHRKbWI5MXFTU2FVcE5IQVJ3?oc=5",
       "publishedAt": "2026-12-24T00:50:07+00:00",
       "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "을지재단 신년 인사",
-      "source": "메디파나뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93VkhiYVpqbWxYNHdZM0tMaHo3S2duQjU5c0NoMUNJTC1GaG8zLXdfWWY5dDd5dVBRZVdEeGJFa3loOTF2NkMxcDhPR1Y2UDBVMVZhZzVOaXR6QU5PT2pfQUhjc0N2Zjlvc1dv?oc=5",
-      "publishedAt": "2026-12-24T00:36:50+00:00",
-      "category": "간호교육",
-      "contentType": "언론기사"
-    },
-    {
-      "title": "제6기 상급종합병원 47곳 지정",
-      "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Gbk9aQU5vd1JuZUZzWmF3NlRSWUhraVNzM1d3V2ZLN2ZfdEVsZ3hQcW5nSEN5bk5NNkY5YlZhemRiQ3gyQkhoRnhpMXhSRC16Q0Fpelg3aXFyZnQwQmpXV1FxRk83QWYxZkE?oc=5",
-      "publishedAt": "2026-12-24T00:29:59+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "자동주입펜 이어 앰플도…1급 응급구조사 업무 확대 추진",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRU9KRVJIRlhhTDZWQkVaN002c2prRHlab19MYmlON0JjZ19aNVVucUpnRG1IU3otalpGdVJsbjA3NjhvRFl0RW1acnhPREhTeDdyZGsxcGljSnhpTEhpVXFydmUwbFdaWnlGeUNB?oc=5",
-      "publishedAt": "2026-12-24T00:29:38+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "서울시醫, 헌법소원부터 국회토론회·1인시위까지···2026년 의료정책 전방위 대응",
-      "source": "의사신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cd3JCYmZmNDIxZ2I4MmxDMVVxLUZ4SUh6aFhjUThKdTFENnl3UWllY3ZaeG1vVGJlVjVNWFlpdWxXVVlLclA3YnZQVzN0MnN5RFgtNXdQaHVNOWlVUUJnOWJlZlZGRXVieldwMGFMNA?oc=5",
-      "publishedAt": "2026-12-24T00:29:00+00:00",
-      "category": "정부·국회",
       "contentType": "공식자료"
     }
   ]
