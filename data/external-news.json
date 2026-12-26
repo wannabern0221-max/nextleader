@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2026-12-26T12:59:32.904530+00:00",
+  "updatedAt": "2026-12-26T21:47:50.313269+00:00",
   "refreshHours": 6,
   "description": "공식기관 자료와 기자 작성 언론기사를 함께 제공합니다.",
   "items": [
     {
+      "title": "이경미 고려대 안산병원 외래간호팀장, 경기도지사 표창",
+      "source": "더글로벌기빙뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMFFsUGF2TmFVbm9BS2NhakRCelloNzlFeU55cHhQX0ZGMlhOc3BzeG9Uak1FeEJkWnhBWUJ5M253LVpodlIwRXBZcHBpYkRKVHFNbw?oc=5",
+      "publishedAt": "2026-12-26T14:21:00+00:00",
+      "category": "간호인력",
+      "contentType": "언론기사"
+    },
+    {
       "title": "대통령 신임 받는 ‘극과 극’ 여성 장관, 이소영과 정은경",
       "source": "조선일보",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFBCdzdBLWR0X0FxbEFoeW9qWGVmbDFmd3RNSkV3WnlCalBMY1dMN19BelZnU0ZSbGs4YW1YTzVCSEw2VnlfU1dJOFlZRWIxVFg4em05cHRXeVk5eGFhcW1Ka0loeGh0dmFjNG1JajJ4bkxtbUNvTmM5WVctWDVLRXM2MFZWdWJKbkFReUk4bw?oc=5",
-      "publishedAt": "2026-12-26T12:36:00+00:00",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
       "category": "보건의료정책",
       "contentType": "언론기사"
     },
@@ -96,8 +104,8 @@
       "source": "메디포뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XcHlmbEVXYldCY2h4QzB4R3JlT2dDbDBxU0FkSEZWZ0dlWkJ6Qzg5MWNRQkFFbXRYVVRiNFY1b1ZFcG5UM1NCbVI0V0pCbDFtQ1dJY0l0cE9DRTRNei1WT3JyeC0?oc=5",
       "publishedAt": "2026-12-25T08:07:48+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
+      "category": "간호정책",
+      "contentType": "언론기사"
     },
     {
       "title": "전국 723곳 중 3위…일산병원, 간호·간병 평가 8년 연속 '최우수'",
@@ -242,6 +250,14 @@
       "publishedAt": "2026-12-24T11:28:17+00:00",
       "category": "정부·국회",
       "contentType": "공식자료"
+    },
+    {
+      "title": "“20년 뒤엔 나 돌볼 사람 없을 것”… 청년 21% ‘의료 보장’ 못 믿는다",
+      "source": "서울신문",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xSzNodl9JS2Q4TmxpX0hFVGpDYUZfeVlJZnlDMjIxN0FPaTBSb2F5cEdQdzlrTUwydWtTaUpzOFVxUFJUMncyZmE5bFBvMHZpNWQ4VzhRQQ?oc=5",
+      "publishedAt": "2026-12-24T09:12:16+00:00",
+      "category": "보건의료정책",
+      "contentType": "언론기사"
     },
     {
       "title": "국립보건연구원, 메르스 치료항체 2029~2030년 임상시험 진입 목표",
@@ -464,22 +480,6 @@
       "source": "간호사신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42VXQwdTk1OXlRQ1NRajYtTHVSeHFydjRvOFpQOVVYRC1VbmZZQjdKZ3Y3a3NHWF93T05vRUZndEJ3YkFLLUtzN29CMG1iWFRtM1dxSXJGS1JYV1I0WXpwUnZDS0dnTExJUU9YT0pB?oc=5",
       "publishedAt": "2026-12-24T01:30:16+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "검체검사 ‘일괄 지급’ 손질…위·수탁 구분지급 시행",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Udi1wZzV4M2YtS285N0pOSmJ4dmdkYkg5NVNhTkRhcmxiUDI4ZWVwdERLOGx3Vllfazg4VzJReWhISDIza2l1aUpmRVU2a2s5WlpiZ0pTM0dvY2o5SkJlcVJFSnZBYzV2RWJRX2xn?oc=5",
-      "publishedAt": "2026-12-24T01:27:37+00:00",
-      "category": "보건복지부",
-      "contentType": "공식자료"
-    },
-    {
-      "title": "상급종합병원 47곳 어떻게 뽑았나…교육전담간호사 배치 첫 반영",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OQzVJWUp3MHRRTmhOSldnZnY3bXBvUW8xWkRpWGVJaW9YY3lWeXlhdFBGeG5RaTQzWXQwZlBOVXNhZlNVRGxwNTc5MWFaUW1HQXF5SWd3ZzhfSTFvbHRKbWI5MXFTU2FVcE5IQVJ3?oc=5",
-      "publishedAt": "2026-12-24T00:50:07+00:00",
       "category": "보건복지부",
       "contentType": "공식자료"
     }
